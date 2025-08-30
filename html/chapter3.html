@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 3: 通勤路上 (8:00-9:00)</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-3-800-900">Chapter 3: 通勤路上 (8:00-9:00)</h1>
+<blockquote>
+<p>李明踏出公寓大门，北京的早高峰已经开始了它每日的"表演"</p>
+</blockquote>
+<h2 id="_1">大纲</h2>
+<h3 id="1">1. 场景引入</h3>
+<ul>
+<li>李明的通勤路线：从中关村到国贸</li>
+<li>早高峰的日常：拥挤的地铁、路面的车流</li>
+<li>意外插曲：路过一起轻微车祸现场</li>
+</ul>
+<h3 id="2">2. 三相交通理论：为什么会堵车</h3>
+<ul>
+<li>自由流、同步流、宽移动堵塞</li>
+<li>幽灵堵车现象</li>
+<li>实用建议：如何选择最佳出行时间</li>
+</ul>
+<h3 id="3">3. 地铁制动的再生能源系统</h3>
+<ul>
+<li>动能与电能的相互转换</li>
+<li>飞轮储能与超级电容</li>
+<li>节能数据对比</li>
+</ul>
+<h3 id="4">4. 安全气囊的瞬时化学反应</h3>
+<ul>
+<li>叠氮化钠的分解反应</li>
+<li>0.04秒的生死时速</li>
+<li>传感器与触发机制</li>
+</ul>
+<h3 id="5">5. 生活小贴士</h3>
+<ul>
+<li>通勤时间优化</li>
+<li>地铁安全站位</li>
+<li>车祸现场处理要点</li>
+</ul>
+<hr />
+<h2 id="_2">早高峰序曲</h2>
+<p>8点整，李明准时走出公寓大门。作为一名在中关村软件园工作的程序员，他已经习惯了这个时间点的北京早高峰。手机上的地图显示，从家到公司的这段路，今天预计需要55分钟——比平时多了10分钟。</p>
+<p>"又是橙色拥堵。"他看了一眼实时路况，整个北四环像是被泼了一层橙红色的颜料。</p>
+<p>地铁站入口已经排起了长队。李明熟练地刷卡进站，加入了这条每天重复的"人流河"。13号线的站台上，LED屏显示下一趟车还有2分钟到达。他下意识地站在了黄色安全线后第三块地砖的位置——这是他计算过的最佳上车点，正好对应着列车第6节车厢的第二扇门。</p>
+<p>列车进站，伴随着特有的金属摩擦声和气流声。李明注意到，当列车减速时，车顶的受电弓闪过几道蓝色的电弧。</p>
+<p>"有意思，"他想，"每天坐地铁，却从没想过这刹车的能量都去哪儿了。"</p>
+<p>挤进车厢后，李明被人流推到了中间位置。透过人群的缝隙，他能看到窗外飞速倒退的隧道壁。列车在西二旗站短暂停留时，站台的显示屏上滚动着新闻："早高峰期间，北四环发生轻微追尾事故，请过往车辆注意避让。"</p>
+<p>"追尾，"旁边一位乘客嘟囔着，"肯定又是跟车太近。"</p>
+<p>李明想起了上周参加的一个技术分享会，有位交通工程师提到了一个有趣的概念——"幽灵堵车"。即使没有事故，车流也会莫名其妙地慢下来，形成堵塞。</p>
+<p>地铁在知春路站再次停靠。这一站下车的人特别多，李明终于能稍微活动一下被挤麻的胳膊。站台上的广播提醒着："列车即将关门，请注意安全。"伴随着"滴滴滴"的警示音，车门缓缓关闭。</p>
+<p>突然，列车猛地一震，紧急制动启动。原来是有乘客的背包被车门夹住了。这种突发状况让李明想到了另一个问题：如果是汽车发生紧急情况，安全气囊是如何在千分之一秒内做出反应的？</p>
+<hr />
+<h2 id="_3">🚗 三相交通理论：为什么会堵车</h2>
+<h3 id="_4">交通流的三种状态</h3>
+<p>你有没有遇到过这种情况：高速公路上明明没有事故，车流却突然慢了下来，过了一段距离后又莫名其妙地恢复正常？这就是交通工程师们研究了几十年的"幽灵堵车"现象。</p>
+<p>德国物理学家鲍里斯·克纳（Boris Kerner）提出的三相交通理论，把车流状态分为三类：</p>
+<div class="codehilite"><pre><span></span><code><span class="k">[自由流]  →  [同步流]  →  [宽移动堵塞]</span>
+<span class="w">  </span><span class="na">↑              ↓              ↓</span>
+<span class="w">  </span><span class="na">└──────────────────────────────┘</span>
+<span class="w">         </span><span class="na">（恢复）</span>
+</code></pre></div>
+
+<ol>
+<li>
+<p><strong>自由流（Free Flow）</strong>
+- 车速：80-120 km/h
+- 车距：&gt;50米
+- 特征：司机可以自由选择车速和车道
+- 密度：&lt;20辆/公里/车道</p>
+</li>
+<li>
+<p><strong>同步流（Synchronized Flow）</strong>
+- 车速：30-80 km/h
+- 车距：10-50米
+- 特征：所有车辆速度趋同，像是被"同步"了
+- 密度：20-45辆/公里/车道</p>
+</li>
+<li>
+<p><strong>宽移动堵塞（Wide Moving Jam）</strong>
+- 车速：0-30 km/h
+- 车距：&lt;10米
+- 特征：走走停停，堵塞像波浪一样向后传播
+- 密度：&gt;45辆/公里/车道</p>
+</li>
+</ol>
+<h3 id="_5">幽灵堵车的形成机制</h3>
+<p>想象一下多米诺骨牌效应，但是是在车流中：</p>
+<div class="codehilite"><pre><span></span><code>正常行驶状态：
+→ [车1] →→→ [车2] →→→ [车3] →→→ [车4] →→→
+
+车1轻踩刹车：
+→ [车1]↓ →→ [车2] →→→ [车3] →→→ [车4] →→→
+
+连锁反应：
+→ [车1] → [车2]↓↓ → [车3]↓↓↓ → [车4]停 →
+
+堵塞波向后传播：
+←←← 堵塞波传播方向 ←←←
+→→→ 车流方向 →→→
+</code></pre></div>
+
+<p>关键因素：</p>
+<ol>
+<li><strong>反应时间延迟</strong>：人类平均反应时间0.7-1.5秒</li>
+<li><strong>过度制动</strong>：后车往往刹车力度&gt;前车</li>
+<li><strong>安全距离不足</strong>：车距&lt;2秒行程（理想值）</li>
+</ol>
+<h3 id="_6">数学模型：跟驰理论</h3>
+<p>最简单的跟驰模型可以用这个公式表示：</p>
+<div class="codehilite"><pre><span></span><code>加速度 = 灵敏度 × (前车速度 - 本车速度)
+a(t+T) = α × [V前(t) - V本(t)]
+</code></pre></div>
+
+<p>其中：</p>
+<ul>
+<li>T = 反应时间（约1秒）</li>
+<li>α = 灵敏度系数（通常为0.3-0.5/秒）</li>
+</ul>
+<p>当车流密度达到临界值时，微小的扰动就会被放大：</p>
+<p>| 车流密度 | 稳定性 | 堵车概率 |</p>
+<table>
+<thead>
+<tr>
+<th>车流密度</th>
+<th>稳定性</th>
+<th>堵车概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt;15辆/km</td>
+<td>稳定</td>
+<td>&lt;5%</td>
+</tr>
+<tr>
+<td>15-25辆/km</td>
+<td>亚稳定</td>
+<td>5-30%</td>
+</tr>
+<tr>
+<td>25-35辆/km</td>
+<td>不稳定</td>
+<td>30-70%</td>
+</tr>
+<tr>
+<td>&gt;35辆/km</td>
+<td>极不稳定</td>
+<td>&gt;70%</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_7">实战应用：如何避免成为堵车的"帮凶"</h3>
+<p><strong>黄金法则：保持车距</strong></p>
+<div class="codehilite"><pre><span></span><code>安全车距 = 车速(km/h) ÷ 2 = 距离(米)
+例：80km/h → 40米车距
+</code></pre></div>
+
+<p><strong>聪明的通勤策略：</strong></p>
+<ol>
+<li><strong>错峰出行</strong>：提前30分钟出门，可节省20-40%通勤时间</li>
+<li><strong>选择车道</strong>：中间车道通常比边道流畅（少变道干扰）</li>
+<li><strong>平滑驾驶</strong>：保持匀速&gt;频繁加减速（省油15-20%）</li>
+<li><strong>预判前方</strong>：观察3-5辆车的动态，不只盯着前车</li>
+</ol>
+<p><strong>北京早高峰数据（基于2024年统计）：</strong>
+| 时间段 | 平均速度 | 拥堵指数 | 建议 |</p>
+<table>
+<thead>
+<tr>
+<th>时间段</th>
+<th>平均速度</th>
+<th>拥堵指数</th>
+<th>建议</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6:30-7:00</td>
+<td>35km/h</td>
+<td>1.3</td>
+<td>最佳</td>
+</tr>
+<tr>
+<td>7:00-7:30</td>
+<td>28km/h</td>
+<td>1.8</td>
+<td>可接受</td>
+</tr>
+<tr>
+<td>7:30-8:30</td>
+<td>22km/h</td>
+<td>2.2</td>
+<td>拥堵</td>
+</tr>
+<tr>
+<td>8:30-9:00</td>
+<td>25km/h</td>
+<td>1.9</td>
+<td>缓解</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_8">⚡ 地铁制动的再生能源系统</h2>
+<h3 id="_9">从动能到电能：能量不会消失</h3>
+<p>每当地铁列车进站刹车时，一列重达300吨、时速70公里的列车需要在30秒内完全停下。这巨大的动能去哪儿了？</p>
+<p>传统刹车将动能转化为热能白白浪费，而现代地铁采用了"再生制动"技术，把刹车变成了发电过程。</p>
+<h3 id="_10">工作原理：电机的双重身份</h3>
+<p>地铁的牵引电机其实是个"变形金刚"：</p>
+<div class="codehilite"><pre><span></span><code>加速时：电动机模式
+[电网] →→ [逆变器] →→ [电机] →→ [车轮]
+  电能        交流电      机械能     动能
+
+制动时：发电机模式  
+[电网] ←← [逆变器] ←← [电机] ←← [车轮]
+  电能        直流电      发电       动能
+</code></pre></div>
+
+<p>关键技术点：</p>
+<ol>
+<li><strong>电机切换</strong>：毫秒级从电动机变为发电机</li>
+<li><strong>能量回馈</strong>：发出的电直接供给其他列车使用</li>
+<li><strong>电压匹配</strong>：通过逆变器调节到电网标准（DC 750V或1500V）</li>
+</ol>
+<h3 id="_11">能量回收效率对比</h3>
+<p>以北京地铁为例，一次进站制动的能量转换：</p>
+<div class="codehilite"><pre><span></span><code>列车动能计算：
+E = 1/2 × m × v²
+E = 0.5 × 300,000kg × (70km/h)² 
+E ≈ 57 MJ（兆焦耳）
+≈ 15.8 kWh（度电）
+</code></pre></div>
+
+<p>| 制动方式 | 能量去向 | 回收率 | 相当于 |</p>
+<table>
+<thead>
+<tr>
+<th>制动方式</th>
+<th>能量去向</th>
+<th>回收率</th>
+<th>相当于</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>传统摩擦制动</td>
+<td>100%转热能</td>
+<td>0%</td>
+<td>浪费15.8度电</td>
+</tr>
+<tr>
+<td>再生制动</td>
+<td>35%回馈电网</td>
+<td>35%</td>
+<td>回收5.5度电</td>
+</tr>
+<tr>
+<td>再生+储能</td>
+<td>45%存储利用</td>
+<td>45%</td>
+<td>回收7.1度电</td>
+</tr>
+<tr>
+<td>理论极限</td>
+<td>-</td>
+<td>60%</td>
+<td>9.5度电</td>
+</tr>
+</tbody>
+</table>
+<p><strong>实际案例：</strong></p>
+<ul>
+<li>北京地铁每天运行约18小时</li>
+<li>平均每列车每天制动800次</li>
+<li>每天可回收：800 × 5.5 = 4400度电</li>
+<li>相当于一个三口之家4年的用电量！</li>
+</ul>
+<h3 id="_12">储能黑科技：飞轮与超级电容</h3>
+<p>当没有其他列车需要用电时，回收的能量怎么办？</p>
+<ol>
+<li><strong>飞轮储能</strong></li>
+</ol>
+<div class="codehilite"><pre><span></span><code>充电（制动时）：
+电能 → 电机加速 → 飞轮旋转（15000 rpm）
+        ↓
+    真空腔体中
+    磁悬浮轴承
+    碳纤维飞轮
+
+放电（加速时）：
+飞轮旋转 → 带动发电机 → 电能输出
+</code></pre></div>
+
+<p>优势：</p>
+<ul>
+<li>充放电次数：&gt;100万次（电池仅3000次）</li>
+<li>能量密度：5-50 Wh/kg</li>
+<li>响应时间：&lt;100毫秒</li>
+<li>寿命：20年（电池5-8年）</li>
+</ul>
+<ol start="2">
+<li><strong>超级电容储能</strong></li>
+</ol>
+<div class="codehilite"><pre><span></span><code>结构示意：
+[+极板] | 电解液 | [-极板]
+   ↓         ↓         ↓
+纳米多孔碳  离子层   纳米多孔碳
+(比表面积: 2000m²/g)
+</code></pre></div>
+
+<p>特点对比：
+| 参数 | 超级电容 | 锂电池 | 飞轮 |</p>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>超级电容</th>
+<th>锂电池</th>
+<th>飞轮</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>功率密度</td>
+<td>10kW/kg</td>
+<td>0.3kW/kg</td>
+<td>5kW/kg</td>
+</tr>
+<tr>
+<td>能量密度</td>
+<td>5Wh/kg</td>
+<td>150Wh/kg</td>
+<td>25Wh/kg</td>
+</tr>
+<tr>
+<td>充电时间</td>
+<td>秒级</td>
+<td>小时级</td>
+<td>分钟级</td>
+</tr>
+<tr>
+<td>循环寿命</td>
+<td>100万次</td>
+<td>3000次</td>
+<td>无限</td>
+</tr>
+<tr>
+<td>成本</td>
+<td>高</td>
+<td>中</td>
+<td>很高</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_13">💥 安全气囊的瞬时化学反应</h2>
+<h3 id="004">0.04秒的生死时速</h3>
+<p>当汽车以50km/h的速度撞击时，从碰撞开始到乘客撞上方向盘，只有0.2秒。安全气囊必须在0.04秒内完全充气——比眨眼还快5倍！</p>
+<p>这个看似不可能的任务，靠的是一个精妙的化学反应。</p>
+<h3 id="_14">核心反应：叠氮化钠的瞬间分解</h3>
+<p>安全气囊的"火药"是叠氮化钠（NaN₃），一种白色晶体：</p>
+<div class="codehilite"><pre><span></span><code>主反应（10毫秒内完成）：
+2 NaN₃ → 2 Na + 3 N₂↑
+叠氮化钠 → 金属钠 + 氮气
+
+副反应（中和危险的金属钠）：
+10 Na + 2 KNO₃ → K₂O + 5 Na₂O + N₂↑
+钾硝酸盐中和
+
+最终反应（生成无害玻璃）：
+K₂O + Na₂O + SiO₂ → 碱硅酸盐玻璃
+（无害的玻璃状物质）
+</code></pre></div>
+
+<p><strong>数据解析：</strong></p>
+<ul>
+<li>130克叠氮化钠 → 67升氮气（标准状态）</li>
+<li>反应温度：瞬间达300°C</li>
+<li>气体膨胀速度：320 km/h</li>
+<li>完全充气时间：30-40毫秒</li>
+</ul>
+<h3 id="_15">触发机制：多重传感器的精确判断</h3>
+<div class="codehilite"><pre><span></span><code>碰撞检测链：
+                    [中央处理器]
+                         ↑
+        ┌────────────────┼────────────────┐
+        ↓                ↓                ↓
+   [加速度传感器]   [压力传感器]    [雷达传感器]
+   检测减速度G值     检测车身变形    预判即将碰撞
+   阈值：-15~-25g    压力突变&gt;50kPa   距离&lt;1m,速度差&gt;30km/h
+</code></pre></div>
+
+<p><strong>触发逻辑（必须同时满足）：</strong></p>
+<ol>
+<li>减速度超过设定阈值（通常15-25g）</li>
+<li>持续时间&gt;3毫秒（排除颠簸）</li>
+<li>至少2个传感器确认</li>
+<li>安全带已系（部分车型）</li>
+</ol>
+<h3 id="_16">充气过程的时序控制</h3>
+<div class="codehilite"><pre><span></span><code>时间轴（毫秒）：
+0ms    ：碰撞开始，传感器触发
+5ms    ：ECU确认碰撞，发出点火信号
+10ms   ：电雷管引爆，叠氮化钠开始分解
+15ms   ：氮气快速产生，气囊开始展开
+25ms   ：气囊展开50%
+40ms   ：气囊完全充气（最大体积约70L）
+60ms   ：乘客接触气囊
+80ms   ：气囊开始泄气（通过排气孔）
+150ms  ：气囊基本放气完毕
+</code></pre></div>
+
+<h3 id="_17">不同位置气囊的差异化设计</h3>
+<p>| 气囊类型 | 容积(L) | 充气时间(ms) | 叠氮化钠量(g) | 特殊设计 |</p>
+<table>
+<thead>
+<tr>
+<th>气囊类型</th>
+<th>容积(L)</th>
+<th>充气时间(ms)</th>
+<th>叠氮化钠量(g)</th>
+<th>特殊设计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>驾驶座正面</td>
+<td>60-70</td>
+<td>30-40</td>
+<td>120-130</td>
+<td>考虑方向盘距离</td>
+</tr>
+<tr>
+<td>副驾正面</td>
+<td>120-140</td>
+<td>40-50</td>
+<td>200-250</td>
+<td>体积更大</td>
+</tr>
+<tr>
+<td>侧面气囊</td>
+<td>15-20</td>
+<td>10-15</td>
+<td>30-40</td>
+<td>更快响应</td>
+</tr>
+<tr>
+<td>帘式气囊</td>
+<td>30-35</td>
+<td>25-30</td>
+<td>50-60</td>
+<td>保持充气6秒</td>
+</tr>
+<tr>
+<td>膝部气囊</td>
+<td>25-30</td>
+<td>20-25</td>
+<td>40-50</td>
+<td>防止下滑</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_18">新技术：智能化与环保化</h3>
+<ol>
+<li>
+<p><strong>自适应气囊</strong>
+- 根据乘客体重调节充气量
+- 识别儿童座椅自动关闭
+- 检测座椅位置优化展开角度</p>
+</li>
+<li>
+<p><strong>环保发气剂</strong>
+- 硝酸胍替代叠氮化钠
+- 无毒、无爆炸风险
+- 分解产物：N₂、H₂O、CO₂</p>
+</li>
+<li>
+<p><strong>外部气囊（实验阶段）</strong></p>
+</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="n">车外气囊布局</span><span class="err">：</span>
+<span class="w">     </span><span class="o">[</span><span class="n">前保险杠气囊</span><span class="o">]</span>
+<span class="w">          </span><span class="err">↓</span>
+<span class="w">    </span><span class="err">┌─────────┐</span>
+<span class="w">    </span><span class="err">│</span><span class="w">   </span><span class="n">车身</span><span class="w">   </span><span class="err">│</span><span class="w"> </span><span class="err">←</span><span class="w"> </span><span class="o">[</span><span class="n">A柱外气囊</span><span class="o">]</span>
+<span class="w">    </span><span class="err">└─────────┘</span>
+<span class="w">          </span><span class="err">↑</span>
+<span class="w">     </span><span class="o">[</span><span class="n">底部气囊</span><span class="o">]</span>
+</code></pre></div>
+
+<p>作用：</p>
+<ul>
+<li>减少行人伤害40%</li>
+<li>侧面碰撞缓冲30%</li>
+<li>翻车时稳定车身</li>
+</ul>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter2.html" class="nav-link prev">← Chapter 2: 早餐时光 (7:00-8:00)</a><a href="chapter4.html" class="nav-link next">Chapter 4: 办公室上午 (9:00-12:00) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

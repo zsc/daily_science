@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 15: 节日中的化学反应</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-15">Chapter 15: 节日中的化学反应</h1>
+<blockquote>
+<p>从春节的烟花到圣诞的彩灯，节日不仅是文化的载体，更是科学的舞台</p>
+</blockquote>
+<h2 id="_1">引言</h2>
+<p>李明和王芳坐在公司年会的圆桌旁，看着舞台上绚烂的灯光效果。"你知道吗，"李明指着天花板上的LED灯带说，"节日其实是观察各种物理化学现象的最佳时机。"</p>
+<p>王芳正在拆一块精装月饼，闻言笑道："你们程序员就是这样，连过节都能想到科学原理。不过说真的，我一直很好奇为什么生日蜡烛那么难吹灭。"</p>
+<p>"那是因为..."李明正要解释，突然窗外传来烟花绽放的声音，五彩斑斓的火花映照在落地窗上。两人不约而同地走到窗边，看着这场视觉盛宴。</p>
+<p>"每一种颜色，都是一个化学反应的故事。"李明轻声说道。</p>
+<p>让我们跟随这些节日场景，一起探索隐藏在欢乐背后的科学密码。</p>
+<h2 id="1">1. 春节烟花的焰色反应</h2>
+<h3 id="_2">场景回放</h3>
+<p>除夕夜11点50分，李明带着家人在小区空地上等待新年钟声。随着倒计时结束，天空瞬间被烟花点亮——红色的牡丹、绿色的柳树、金色的菊花，还有那些拖着长尾巴的流星雨。</p>
+<p>小侄子兴奋地问："叔叔，为什么烟花有这么多颜色？"</p>
+<h3 id="_3">科学解密</h3>
+<p>烟花的绚丽色彩来自于金属元素的焰色反应。当金属化合物在高温下燃烧时，电子吸收能量跃迁到高能级，随后释放特定波长的光回到基态。</p>
+<p><strong>常见烟花颜色的化学来源：</strong></p>
+<p>| 颜色 | 金属元素 | 化合物举例 | 波长范围(nm) |</p>
+<table>
+<thead>
+<tr>
+<th>颜色</th>
+<th>金属元素</th>
+<th>化合物举例</th>
+<th>波长范围(nm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>红色</td>
+<td>锶(Sr)</td>
+<td>硝酸锶、碳酸锶</td>
+<td>650-700</td>
+</tr>
+<tr>
+<td>橙色</td>
+<td>钙(Ca)</td>
+<td>氯化钙、硫酸钙</td>
+<td>590-620</td>
+</tr>
+<tr>
+<td>黄色</td>
+<td>钠(Na)</td>
+<td>硝酸钠、草酸钠</td>
+<td>570-590</td>
+</tr>
+<tr>
+<td>绿色</td>
+<td>钡(Ba)</td>
+<td>氯化钡、硝酸钡</td>
+<td>495-570</td>
+</tr>
+<tr>
+<td>蓝色</td>
+<td>铜(Cu)</td>
+<td>氯化铜、碱式碳酸铜</td>
+<td>450-495</td>
+</tr>
+<tr>
+<td>紫色</td>
+<td>钾(K)+铜</td>
+<td>混合配方</td>
+<td>380-450</td>
+</tr>
+<tr>
+<td>银白</td>
+<td>镁(Mg)、铝(Al)</td>
+<td>镁粉、铝粉</td>
+<td>全光谱</td>
+</tr>
+<tr>
+<td>金色</td>
+<td>铁(Fe)</td>
+<td>铁粉、氧化铁</td>
+<td>复合光谱</td>
+</tr>
+</tbody>
+</table>
+<p><strong>烟花的基本结构：</strong></p>
+<div class="codehilite"><pre><span></span><code><span class="w">     </span>引信
+<span class="w">       </span><span class="o">|</span>
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span>发射药<span class="w"> </span><span class="o">|</span><span class="w">  </span><span class="o">&lt;-</span><span class="w"> </span>黑火药推进
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">       </span><span class="o">||</span>
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span>爆炸药<span class="w"> </span><span class="o">|</span><span class="w">  </span><span class="o">&lt;-</span><span class="w"> </span>产生爆炸效果
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">       </span><span class="o">||</span>
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span>效果药<span class="w"> </span><span class="o">|</span><span class="w">  </span><span class="o">&lt;-</span><span class="w"> </span>含金属盐，产生颜色
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">       </span><span class="o">||</span>
+<span class="w">    </span><span class="o">=========</span>
+<span class="w">    </span><span class="o">|</span><span class="w"> </span>造型药<span class="w"> </span><span class="o">|</span><span class="w">  </span><span class="o">&lt;-</span><span class="w"> </span>控制烟花形状
+<span class="w">    </span><span class="o">=========</span>
+</code></pre></div>
+
+<p><strong>焰色反应的量子力学原理：</strong></p>
+<ol>
+<li><strong>激发态形成</strong>：金属原子外层电子吸收热能，从基态E₀跃迁到激发态E₁</li>
+<li><strong>能级跃迁</strong>：ΔE = E₁ - E₀ = hν（h为普朗克常数，ν为光频率）</li>
+<li><strong>特征光谱</strong>：每种元素都有独特的电子能级结构，产生特定颜色</li>
+</ol>
+<p><strong>烟花效果的化学配方：</strong></p>
+<ul>
+<li><strong>闪光效果</strong>：加入铝粉或镁粉，燃烧时产生2000°C以上高温</li>
+<li><strong>拖尾效果</strong>：使用木炭粉或铁粉，燃烧较慢形成尾迹</li>
+<li><strong>爆鸣效果</strong>：高氯酸钾+铝粉，快速反应产生声响</li>
+<li><strong>烟雾效果</strong>：有机染料+氯化钾，低温升华产生彩烟</li>
+</ul>
+<h3 id="_4">生活应用与安全提示</h3>
+<p><strong>安全观赏距离：</strong></p>
+<ul>
+<li>家用小型烟花：至少5米</li>
+<li>中型烟花：至少25米</li>
+<li>大型专业烟花：至少100米</li>
+</ul>
+<p><strong>环保小知识：</strong>
+现代环保烟花采用：</p>
+<ul>
+<li>无硫配方减少SO₂排放</li>
+<li>生物降解外壳替代塑料</li>
+<li>低烟配方减少PM2.5</li>
+<li>电子烟花作为替代方案</li>
+</ul>
+<p><strong>趣味实验（安全版）：</strong>
+在家可以用食盐做简单的焰色反应实验：</p>
+<ol>
+<li>准备酒精灯和铁丝</li>
+<li>铁丝蘸少量食盐</li>
+<li>放在火焰上观察黄色火焰</li>
+<li>这就是钠的焰色反应！</li>
+</ol>
+<h2 id="2">2. 月饼防腐的食品科学</h2>
+<h3 id="_5">场景切换</h3>
+<p>中秋节前一个月，王芳收到了客户送的一盒广式月饼。她仔细查看包装："保质期60天，这么长？里面加了什么防腐剂吗？"</p>
+<p>同事小张凑过来："我家自制的月饼，放冰箱一周就长毛了。商业月饼到底用了什么黑科技？"</p>
+<p>王芳打开一个莲蓉蛋黄月饼，切开后发现里面的蛋黄依然金黄油亮，莲蓉也保持着细腻的质地。"而且你看，配料表里好像也没有什么听起来很化学的添加剂。"</p>
+<h3 id="_6">防腐技术详解</h3>
+<p>月饼的长效保鲜并非依赖大量防腐剂，而是综合运用了多种食品科学技术：</p>
+<ol>
+<li><strong>水分活度(Aw)控制</strong></li>
+</ol>
+<div class="codehilite"><pre><span></span><code>水分活度与微生物生长关系：
+Aw &gt; 0.95  细菌快速繁殖
+Aw 0.80-0.95  酵母霉菌生长
+Aw 0.60-0.80  耐旱霉菌生长
+Aw &lt; 0.60  微生物基本停止生长
+
+月饼水分活度：0.65-0.75
+</code></pre></div>
+
+<p><strong>关键技术：</strong></p>
+<ul>
+<li>高糖配方：糖浓度达45-55%，结合自由水</li>
+<li>油脂包裹：25-35%油脂形成疏水层</li>
+<li>低水分含量：总水分控制在20%以下</li>
+</ul>
+<ol start="2">
+<li><strong>天然防腐体系</strong></li>
+</ol>
+<p>| 成分 | 防腐机理 | 添加量 |</p>
+<table>
+<thead>
+<tr>
+<th>成分</th>
+<th>防腐机理</th>
+<th>添加量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>山梨酸钾</td>
+<td>抑制霉菌酵母</td>
+<td>0.05-0.1%</td>
+</tr>
+<tr>
+<td>脱氢乙酸钠</td>
+<td>广谱抗菌</td>
+<td>0.03-0.05%</td>
+</tr>
+<tr>
+<td>维生素E</td>
+<td>抗氧化</td>
+<td>0.01-0.02%</td>
+</tr>
+<tr>
+<td>柠檬酸</td>
+<td>pH调节</td>
+<td>0.1-0.2%</td>
+</tr>
+<tr>
+<td>蛋黄卵磷脂</td>
+<td>天然乳化防腐</td>
+<td>内源性</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li><strong>加工工艺保障</strong></li>
+</ol>
+<p><strong>高温烘烤灭菌：</strong></p>
+<ul>
+<li>表面温度：180-200°C</li>
+<li>中心温度：≥85°C持续15分钟</li>
+<li>杀灭营养型细菌和部分芽孢</li>
+</ul>
+<p><strong>真空包装技术：</strong></p>
+<div class="codehilite"><pre><span></span><code>包装流程：
+月饼冷却 → 脱氧剂放置 → 抽真空
+    ↓           ↓            ↓
+  35°C以下   吸收残余O₂   真空度-0.08MPa
+    ↓           ↓            ↓
+充氮保护 ← 热封包装 ← 铝箔阻隔
+</code></pre></div>
+
+<ol start="4">
+<li><strong>栅栏技术(Hurdle Technology)</strong></li>
+</ol>
+<p>多重屏障协同作用：</p>
+<ul>
+<li>pH栅栏：控制pH 4.5-5.5</li>
+<li>Aw栅栏：水分活度&lt;0.75</li>
+<li>氧化还原栅栏：脱氧剂创造厌氧环境</li>
+<li>温度栅栏：低温储存延缓反应</li>
+<li>化学栅栏：适量防腐剂</li>
+</ul>
+<p><strong>月饼变质的化学反应：</strong></p>
+<ol>
+<li><strong>油脂氧化</strong>：不饱和脂肪酸+O₂ → 过氧化物 → 醛酮类(哈喇味)</li>
+<li><strong>美拉德反应</strong>：还原糖+氨基酸 → 褐变产物</li>
+<li><strong>淀粉老化</strong>：直链淀粉重结晶 → 质地变硬</li>
+</ol>
+<h3 id="_7">保存小贴士</h3>
+<p><strong>不同月饼的最佳保存方法：</strong></p>
+<p>| 月饼类型 | 常温保存 | 冷藏保存 | 冷冻保存 | 注意事项 |</p>
+<table>
+<thead>
+<tr>
+<th>月饼类型</th>
+<th>常温保存</th>
+<th>冷藏保存</th>
+<th>冷冻保存</th>
+<th>注意事项</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>广式月饼</td>
+<td>25天</td>
+<td>不建议</td>
+<td>不建议</td>
+<td>油脂含量高，冷藏易返生</td>
+</tr>
+<tr>
+<td>苏式月饼</td>
+<td>15天</td>
+<td>30天</td>
+<td>60天</td>
+<td>酥皮怕潮，需密封</td>
+</tr>
+<tr>
+<td>冰皮月饼</td>
+<td>不可</td>
+<td>7天</td>
+<td>30天</td>
+<td>必须冷链，解冻后尽快食用</td>
+</tr>
+<tr>
+<td>鲜肉月饼</td>
+<td>1天</td>
+<td>3天</td>
+<td>不建议</td>
+<td>现做现吃最佳</td>
+</tr>
+</tbody>
+</table>
+<p><strong>家庭自制月饼延长保质期方法：</strong></p>
+<ol>
+<li><strong>提高糖油比</strong>：糖达到40%，油达到25%</li>
+<li><strong>降低水分</strong>：馅料炒制更干，皮更薄</li>
+<li><strong>添加天然防腐剂</strong>：蜂蜜(15%)、食盐(1.5%)</li>
+<li><strong>独立包装</strong>：每个月饼单独密封+脱氧剂</li>
+<li><strong>快速冷却</strong>：出炉后风扇吹凉，减少冷凝水</li>
+</ol>
+<p><strong>判断月饼是否变质：</strong></p>
+<ul>
+<li>看：表面发霉、油脂析出过多</li>
+<li>闻：哈喇味、酸味、霉味</li>
+<li>摸：表皮发粘、馅料拉丝</li>
+<li>尝：口感发苦、发酸</li>
+</ul>
+<h2 id="3-led">3. 圣诞树LED灯串的并联电路</h2>
+<h3 id="_8">场景描述</h3>
+<p>12月24日晚上，李明正在帮公司布置圣诞树。他打开一盒100灯的LED灯串，插上电源，五彩斑斓的灯光瞬间点亮了整棵树。</p>
+<p>"奇怪，"实习生小王拿着另一串灯说，"我不小心踩断了一个灯泡，为什么其他灯还在亮？我记得小时候家里的老式灯串，坏一个全都不亮了。"</p>
+<p>李明笑着解释："这就是串联和并联电路的区别。现代LED灯串采用了更聪明的设计。"</p>
+<p>他拿出一个坏掉的灯泡仔细观察："你看这个小灯泡里面，其实暗藏玄机。"</p>
+<h3 id="_9">电路原理分析</h3>
+<p><strong>传统白炽灯串 vs 现代LED灯串：</strong></p>
+<div class="codehilite"><pre><span></span><code>传统串联电路（老式）：
+电源 ─┬─ 灯1 ─ 灯2 ─ 灯3 ─ ... ─ 灯N ─┐
+      └────────────────────────────────┘
+问题：任一灯泡断路，整串熄灭
+
+现代并联分组电路：
+电源 ─┬─[组1: 灯1─灯2─灯3]─┐
+      ├─[组2: 灯4─灯5─灯6]─┤
+      ├─[组3: 灯7─灯8─灯9]─┤
+      └─────────────────────┘
+优势：一组故障不影响其他组
+</code></pre></div>
+
+<p><strong>LED灯串的三种主要设计：</strong></p>
+<ol>
+<li><strong>纯并联设计</strong>
+- 每个LED独立连接
+- 优点：单灯故障不影响其他
+- 缺点：线路复杂，成本高
+- 电流计算：I总 = n × I单个LED</li>
+</ol>
+<p><strong>2. 串并混合设计</strong>（最常见）</p>
+<div class="codehilite"><pre><span></span><code>具体结构：
+AC 220V → 整流桥 → 降压 → 多组并联
+         每组内部3-5个LED串联
+
+单组电压：3.2V × 3 = 9.6V（三个LED串联）
+总功率：0.06W × 100灯 = 6W
+</code></pre></div>
+
+<ol start="3">
+<li><strong>智能防断路设计</strong></li>
+</ol>
+<p>| 技术方案 | 工作原理 | 成本 | 可靠性 |</p>
+<table>
+<thead>
+<tr>
+<th>技术方案</th>
+<th>工作原理</th>
+<th>成本</th>
+<th>可靠性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>并联二极管</td>
+<td>每个LED并联旁路二极管</td>
+<td>中</td>
+<td>高</td>
+</tr>
+<tr>
+<td>保险丝短路</td>
+<td>LED烧断后内部短路</td>
+<td>低</td>
+<td>中</td>
+</tr>
+<tr>
+<td>智能芯片</td>
+<td>检测断路自动旁路</td>
+<td>高</td>
+<td>极高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>LED发光原理：</strong></p>
+<div class="codehilite"><pre><span></span><code>LED能带结构：
+     导带
+      ↑
+    光子发射 hν
+      ↓
+    价带
+
+发光波长：λ = hc/Eg
+Eg：带隙能量
+h：普朗克常数
+c：光速
+</code></pre></div>
+
+<p><strong>不同颜色LED的材料和电压：</strong></p>
+<p>| 颜色 | 半导体材料 | 正向电压(V) | 波长(nm) |</p>
+<table>
+<thead>
+<tr>
+<th>颜色</th>
+<th>半导体材料</th>
+<th>正向电压(V)</th>
+<th>波长(nm)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>红色</td>
+<td>AlGaAs</td>
+<td>1.8-2.2</td>
+<td>620-750</td>
+</tr>
+<tr>
+<td>黄色</td>
+<td>GaAsP</td>
+<td>2.0-2.2</td>
+<td>570-590</td>
+</tr>
+<tr>
+<td>绿色</td>
+<td>GaP/InGaN</td>
+<td>2.0-3.5</td>
+<td>495-570</td>
+</tr>
+<tr>
+<td>蓝色</td>
+<td>InGaN/SiC</td>
+<td>3.0-3.5</td>
+<td>450-495</td>
+</tr>
+<tr>
+<td>白色</td>
+<td>蓝光+荧光粉</td>
+<td>3.0-3.5</td>
+<td>全光谱</td>
+</tr>
+</tbody>
+</table>
+<p><strong>灯串闪烁控制：</strong></p>
+<div class="codehilite"><pre><span></span><code>控制器电路：
+┌─────────────┐
+│  单片机MCU  │ ← 程序控制
+├─────────────┤
+│ 驱动电路×4  │ → 4路独立控制
+└─────────────┘
+       ↓
+  渐变/闪烁/流水/呼吸效果
+</code></pre></div>
+
+<p>常见闪烁模式的实现：</p>
+<ol>
+<li><strong>常亮</strong>：持续供电</li>
+<li><strong>闪烁</strong>：PWM占空比50%</li>
+<li><strong>渐变</strong>：PWM占空比0→100%</li>
+<li><strong>追逐</strong>：依次点亮熄灭</li>
+<li><strong>呼吸</strong>：正弦波调制</li>
+</ol>
+<h3 id="_10">选购指南</h3>
+<p><strong>选择LED灯串的关键参数：</strong></p>
+<ol>
+<li>
+<p><strong>防护等级</strong>
+- IP20：室内用，无防水
+- IP44：防溅水，室内外均可
+- IP65：防水，适合户外
+- IP67：可短时浸水</p>
+</li>
+<li>
+<p><strong>功率与能耗对比</strong></p>
+</li>
+</ol>
+<div class="codehilite"><pre><span></span><code><span class="mf">100</span><span class="n">灯能耗比较</span><span class="err">：</span>
+<span class="n">白炽灯串</span><span class="err">：</span><span class="mf">100</span><span class="n">灯</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">0.5</span><span class="n">W</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">50</span><span class="n">W</span>
+<span class="n">LED灯串</span><span class="err">：</span><span class="mf">100</span><span class="n">灯</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">0.06</span><span class="n">W</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">6</span><span class="n">W</span>
+<span class="n">节能率</span><span class="err">：</span><span class="mf">88</span><span class="err">%</span>
+
+<span class="n">全天开启电费</span><span class="err">（</span><span class="mf">0.5</span><span class="n">元</span><span class="o">/</span><span class="n">度</span><span class="err">）：</span>
+<span class="n">白炽灯</span><span class="err">：</span><span class="mf">50</span><span class="n">W</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">24</span><span class="n">h</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">30</span><span class="n">天</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">36</span><span class="n">度</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">18</span><span class="n">元</span>
+<span class="n">LED灯</span><span class="err">：</span><span class="mf">6</span><span class="n">W</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">24</span><span class="n">h</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mf">30</span><span class="n">天</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">4.3</span><span class="n">度</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mf">2.15</span><span class="n">元</span>
+</code></pre></div>
+
+<ol start="3">
+<li>
+<p><strong>安全认证</strong>
+- CE认证：欧洲标准
+- UL认证：美国标准
+- CCC认证：中国强制认证
+- RoHS：无铅环保</p>
+</li>
+<li>
+<p><strong>智能功能</strong>
+- 蓝牙/WiFi控制
+- 音乐同步
+- 定时开关
+- 颜色自定义</p>
+</li>
+</ol>
+<p><strong>使用注意事项：</strong></p>
+<ol>
+<li>不要超过串联上限（通常300-500灯）</li>
+<li>避免过度弯折导线</li>
+<li>收纳时避免缠绕过紧</li>
+<li>定期检查插头和线路老化</li>
+<li>户外使用必须选防水型</li>
+</ol>
+<h2 id="4">4. 生日蜡烛为什么吹不灭</h2>
+<h3 id="_11">有趣现象</h3>
+<h3 id="_12">科学解释</h3>
+<h3 id="_13">派对小技巧</h3>
+<h2 id="5">5. 香槟开瓶的物理学</h2>
+<h3 id="_14">庆祝时刻</h3>
+<h3 id="_15">压力与气泡的秘密</h3>
+<h3 id="_16">开瓶艺术</h3>
+<h2 id="_17">本章小结</h2>
+<h2 id="_18">知识要点速览</h2>
+<h2 id="_19">延伸阅读</h2>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter14.html" class="nav-link prev">← Chapter 14: 居住环境的隐形守护</a><a href="chapter16.html" class="nav-link next">Chapter 16: 现代出行的科技支撑 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

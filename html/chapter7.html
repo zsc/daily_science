@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 7: 健身时间 (18:00-19:00)</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-7-1800-1900">Chapter 7: 健身时间 (18:00-19:00)</h1>
+<h2 id="_1">六点的汗水哲学</h2>
+<p>下午六点，李明关掉电脑屏幕，伸了个懒腰。写了一天代码的他感觉脖子有些僵硬，是时候去公司健身房活动一下了。</p>
+<p>换好运动装备，李明先在跑步机上慢跑热身。旁边的同事小张正在做深蹲，看起来很吃力："李哥，我昨天练腿，今天走路都疼，是不是乳酸堆积太多了？"</p>
+<p>"其实乳酸背了很多年的黑锅呢。"李明调整着跑步机的速度，"你那个延迟性肌肉酸痛，真正的罪魁祸首可不是乳酸。"</p>
+<p>热身结束后，李明开始了今天的力量训练。看着镜子里逐渐充血的肌肉，他想起了上次健身教练说的话："即使停止运动后，身体还会继续燃烧脂肪好几个小时。"这个神奇的EPOC效应，让他对今晚的大餐少了几分负罪感。</p>
+<p>做到第三组卧推时，李明发现虽然有两个月没练这个动作，但身体似乎还"记得"正确的发力方式。肌肉记忆，这个神奇的现象背后，藏着怎样的神经科学密码呢？</p>
+<h2 id="_2">乳酸堆积的真相与恢复</h2>
+<h3 id="_3">乳酸：被误解的"疲劳物质"</h3>
+<p>长期以来，乳酸一直被认为是导致肌肉疲劳和酸痛的罪魁祸首。但现代运动生理学研究表明，这其实是一个巨大的误解。</p>
+<div class="codehilite"><pre><span></span><code><span class="err">葡萄糖分解过程：</span>
+<span class="w">          </span><span class="err">有氧条件充足</span>
+<span class="err">葡萄糖</span><span class="w"> </span><span class="o">-----------------&gt;</span><span class="w"> </span><span class="n">CO₂</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">H₂O</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="err">大量</span><span class="n">ATP</span>
+<span class="w">   </span><span class="o">|</span>
+<span class="w">   </span><span class="o">|</span><span class="w"> </span><span class="err">无氧</span><span class="o">/</span><span class="err">高强度运动</span>
+<span class="w">   </span><span class="n">v</span>
+<span class="err">丙酮酸</span><span class="w"> </span><span class="o">---&gt;</span><span class="w"> </span><span class="err">乳酸</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="err">少量</span><span class="n">ATP</span>
+<span class="w">        </span><span class="o">^</span>
+<span class="w">        </span><span class="o">|</span>
+<span class="w">        </span><span class="err">这不是终点！</span>
+</code></pre></div>
+
+<h4 id="_4">乳酸的真实身份</h4>
+<ol>
+<li>
+<p><strong>能量货币的中转站</strong>
+   - 乳酸并非代谢废物，而是重要的能量底物
+   - 可以被心脏、大脑、肝脏作为燃料使用
+   - 通过Cori循环转化回葡萄糖</p>
+</li>
+<li>
+<p><strong>快速供能的产物</strong>
+   - 高强度运动时，糖酵解速度超过有氧代谢
+   - 乳酸生成是为了维持NAD+/NADH平衡
+   - 保证糖酵解持续进行，提供快速能量</p>
+</li>
+<li>
+<p><strong>清除速度很快</strong>
+   - 运动后30-60分钟内基本清除
+   - 不会导致第二天的肌肉酸痛
+   - 轻度有氧运动可加速清除</p>
+</li>
+</ol>
+<h3 id="doms">延迟性肌肉酸痛（DOMS）的真凶</h3>
+<p>你运动后24-72小时出现的肌肉酸痛，其实与乳酸无关：</p>
+<div class="codehilite"><pre><span></span><code>DOMS发生机制：
+
+运动（尤其离心收缩）
+        |
+        v
+   肌纤维微损伤
+        |
+        v
+   炎症反应启动
+   /    |    \
+  /     |     \
+白细胞 前列腺素 组胺
+聚集   释放    分泌
+  \     |     /
+   \    |    /
+    疼痛感知
+</code></pre></div>
+
+<h4 id="doms_1">影响DOMS的因素</h4>
+<p>| 因素 | 影响程度 | 原因 |</p>
+<table>
+<thead>
+<tr>
+<th>因素</th>
+<th>影响程度</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>离心收缩</td>
+<td>★★★★★</td>
+<td>肌纤维承受更大张力</td>
+</tr>
+<tr>
+<td>运动新手</td>
+<td>★★★★☆</td>
+<td>肌肉适应性差</td>
+</tr>
+<tr>
+<td>运动强度</td>
+<td>★★★☆☆</td>
+<td>超过适应范围</td>
+</tr>
+<tr>
+<td>动作陌生度</td>
+<td>★★★☆☆</td>
+<td>募集模式不熟悉</td>
+</tr>
+<tr>
+<td>环境温度</td>
+<td>★★☆☆☆</td>
+<td>低温增加僵硬度</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_5">科学恢复策略</h3>
+<ol>
+<li>
+<p><strong>主动恢复</strong>
+   - 低强度有氧运动促进血液循环
+   - 瑜伽、游泳效果最佳
+   - 避免完全静止不动</p>
+</li>
+<li>
+<p><strong>营养补充</strong>
+   - 运动后30分钟内补充蛋白质
+   - 碳水化合物帮助糖原恢复
+   - 抗氧化剂（维C、维E）减轻炎症</p>
+</li>
+<li>
+<p><strong>物理治疗</strong>
+   - 冷热交替浴：血管收缩-舒张循环
+   - 泡沫轴放松：改善筋膜滑动
+   - 适度拉伸：不要过度</p>
+</li>
+</ol>
+<h2 id="epoc">EPOC效应：运动后的持续燃脂</h2>
+<h3 id="epoc_1">什么是EPOC？</h3>
+<p>EPOC（Excess Post-exercise Oxygen Consumption，运动后过量氧耗）是指运动结束后，身体氧气消耗量仍高于安静水平的现象。</p>
+<div class="codehilite"><pre><span></span><code><span class="err">氧耗曲线：</span>
+
+<span class="err">氧耗量</span>
+<span class="w">  </span><span class="o">^</span>
+<span class="w">  </span><span class="o">|</span><span class="w">     </span><span class="err">运动期间</span>
+<span class="w">  </span><span class="o">|</span><span class="w">    </span><span class="o">/</span><span class="err">\</span>
+<span class="w">  </span><span class="o">|</span><span class="w">   </span><span class="o">/</span><span class="w">  </span><span class="err">\</span><span class="w">    </span><span class="n">EPOC期</span><span class="err">（可持续</span><span class="mi">24</span><span class="o">-</span><span class="mi">48</span><span class="err">小时）</span>
+<span class="w">  </span><span class="o">|</span><span class="w">  </span><span class="o">/</span><span class="w">    </span><span class="err">\</span><span class="n">___</span>
+<span class="w">  </span><span class="o">|</span><span class="w"> </span><span class="o">/</span><span class="w">         </span><span class="err">\</span><span class="n">___</span>
+<span class="w">  </span><span class="o">|/</span><span class="w">              </span><span class="err">\</span><span class="n">___</span>
+<span class="w">  </span><span class="o">|</span><span class="n">__________________</span><span class="o">|</span><span class="n">___基础代谢水平</span>
+<span class="w">  </span><span class="err">时间</span><span class="w"> </span><span class="o">------------&gt;</span>
+</code></pre></div>
+
+<h3 id="epoc_2">EPOC的生理机制</h3>
+<p>运动后身体需要"还债"：</p>
+<ol>
+<li>
+<p><strong>乳酸清除</strong>（10-15%）
+   - 转化为葡萄糖需要能量
+   - 肝脏糖异生过程</p>
+</li>
+<li>
+<p><strong>磷酸肌酸再合成</strong>（10%）
+   - ATP-CP系统恢复
+   - 需要有氧代谢提供ATP</p>
+</li>
+<li>
+<p><strong>体温调节</strong>（60-70%）
+   - 核心体温每升高1°C
+   - 代谢率提高13%
+   - 散热过程消耗能量</p>
+</li>
+<li>
+<p><strong>激素作用</strong>（10-15%）
+   - 肾上腺素、去甲肾上腺素持续分泌
+   - 生长激素促进脂肪分解
+   - 甲状腺激素提高代谢率</p>
+</li>
+</ol>
+<h3 id="epoc_3">最大化EPOC的运动策略</h3>
+<p>不同运动方式的EPOC效果差异很大：</p>
+<p>| 运动类型 | EPOC持续时间 | 额外消耗热量 | 适合人群 |</p>
+<table>
+<thead>
+<tr>
+<th>运动类型</th>
+<th>EPOC持续时间</th>
+<th>额外消耗热量</th>
+<th>适合人群</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HIIT高强度间歇</td>
+<td>24-48小时</td>
+<td>150-200 kcal</td>
+<td>有基础者</td>
+</tr>
+<tr>
+<td>抗阻训练</td>
+<td>15-38小时</td>
+<td>100-150 kcal</td>
+<td>所有人</td>
+</tr>
+<tr>
+<td>中等有氧</td>
+<td>3-8小时</td>
+<td>50-80 kcal</td>
+<td>初学者</td>
+</tr>
+<tr>
+<td>低强度有氧</td>
+<td>0.5-2小时</td>
+<td>20-30 kcal</td>
+<td>恢复期</td>
+</tr>
+</tbody>
+</table>
+<h4 id="hiit">HIIT训练方案示例</h4>
+<div class="codehilite"><pre><span></span><code><span class="n">Tabata</span><span class="w"> </span><span class="n">Protocol</span><span class="w"> </span><span class="p">(</span><span class="mi">4</span><span class="err">分钟</span><span class="p">)</span><span class="o">:</span>
+<span class="p">[</span><span class="err">全力</span><span class="mi">20</span><span class="err">秒</span><span class="p">]</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="p">[</span><span class="err">休息</span><span class="mi">10</span><span class="err">秒</span><span class="p">]</span><span class="w"> </span><span class="err">×</span><span class="w"> </span><span class="mi">8</span><span class="err">组</span>
+
+<span class="err">运动强度</span>
+<span class="mi">100</span><span class="o">%|</span><span class="w">  </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span>
+<span class="w"> </span><span class="mi">80</span><span class="o">%|</span><span class="w">  </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">  </span>
+<span class="w"> </span><span class="mi">60</span><span class="o">%|</span><span class="w">  </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span><span class="w">    </span><span class="err">████</span>
+<span class="w"> </span><span class="mi">40</span><span class="o">%|</span><span class="w">  </span><span class="err">████</span><span class="n">____</span><span class="err">████</span><span class="n">____</span><span class="err">████</span><span class="n">____</span><span class="err">████</span>
+<span class="w"> </span><span class="mi">20</span><span class="o">%|</span><span class="w">  </span>
+<span class="w">  </span><span class="mi">0</span><span class="o">%|</span><span class="n">________________________________</span>
+<span class="w">    </span><span class="mi">0</span><span class="w">   </span><span class="mi">30</span><span class="w">   </span><span class="mi">60</span><span class="w">   </span><span class="mi">90</span><span class="w">  </span><span class="mi">120</span><span class="w">  </span><span class="mi">150</span><span class="w">  </span><span class="mi">180</span><span class="w">  </span><span class="mi">210</span><span class="w">  </span><span class="mi">240</span><span class="err">秒</span>
+</code></pre></div>
+
+<h4 id="epoc_4">影响EPOC的关键因素</h4>
+<ol>
+<li>
+<p><strong>运动强度</strong> &gt; 运动时长
+   - 70% VO₂max以上效果显著
+   - 间歇训练优于持续训练</p>
+</li>
+<li>
+<p><strong>肌肉参与量</strong>
+   - 复合动作 &gt; 孤立动作
+   - 深蹲、硬拉EPOC效果最好</p>
+</li>
+<li>
+<p><strong>代谢压力</strong>
+   - 短间歇、高密度
+   - 乳酸堆积程度正相关</p>
+</li>
+</ol>
+<h2 id="_6">肌肉记忆的神经科学基础</h2>
+<h3 id="_7">肌肉记忆的本质</h3>
+<p>"肌肉记忆"这个词其实有些误导，因为记忆并不储存在肌肉中，而是在神经系统里。</p>
+<div class="codehilite"><pre><span></span><code><span class="err">肌肉记忆形成路径：</span>
+
+<span class="w">    </span><span class="err">大脑运动皮层</span>
+<span class="w">         </span><span class="o">|</span>
+<span class="w">         </span><span class="o">|</span><span class="w"> </span><span class="err">反复练习</span>
+<span class="w">         </span><span class="n">v</span>
+<span class="w">    </span><span class="err">运动程序编码</span>
+<span class="w">         </span><span class="o">|</span>
+<span class="w">         </span><span class="o">|</span><span class="w"> </span><span class="err">髓鞘化</span>
+<span class="w">         </span><span class="n">v</span>
+<span class="w">    </span><span class="err">小脑优化存储</span><span class="w"> </span><span class="o">&lt;----&gt;</span><span class="w"> </span><span class="err">基底节自动化</span>
+<span class="w">         </span><span class="o">|</span><span class="w">                    </span><span class="o">|</span>
+<span class="w">         </span><span class="o">|</span><span class="w"> </span><span class="err">快速</span><span class="w">               </span><span class="o">|</span><span class="w"> </span><span class="err">无意识</span>
+<span class="w">         </span><span class="o">|</span><span class="w"> </span><span class="err">传导</span><span class="w">               </span><span class="o">|</span><span class="w"> </span><span class="err">执行</span>
+<span class="w">         </span><span class="n">v</span><span class="w">                    </span><span class="n">v</span>
+<span class="w">    </span><span class="err">脊髓运动神经元</span><span class="w"> </span><span class="o">-----&gt;</span><span class="w"> </span><span class="err">肌肉纤维</span>
+</code></pre></div>
+
+<h3 id="_8">神经适应的层级</h3>
+<h4 id="1">1. 中枢神经适应</h4>
+<p><strong>运动皮层重组</strong></p>
+<ul>
+<li>相关脑区面积扩大</li>
+<li>神经元连接增强</li>
+<li>突触效率提高</li>
+</ul>
+<p><strong>小脑学习</strong></p>
+<ul>
+<li>动作精确度提升</li>
+<li>时序控制优化</li>
+<li>误差修正机制</li>
+</ul>
+<p><strong>基底节参与</strong></p>
+<ul>
+<li>动作程序化</li>
+<li>自动执行</li>
+<li>注意力需求降低</li>
+</ul>
+<h4 id="2">2. 外周神经适应</h4>
+<p><strong>运动单位募集</strong></p>
+<div class="codehilite"><pre><span></span><code>初学者募集模式：
+运动单位 1: ████_________ (30%)
+运动单位 2: ___████______ (30%)  
+运动单位 3: ______████___ (30%)
+效率：低，不同步
+
+熟练者募集模式：
+运动单位 1: ████████████ (90%)
+运动单位 2: ████████████ (90%)
+运动单位 3: ████████████ (90%)
+效率：高，同步化
+</code></pre></div>
+
+<p><strong>神经-肌肉协调</strong></p>
+<ul>
+<li>主动肌与拮抗肌配合</li>
+<li>协同肌参与优化</li>
+<li>不必要的肌肉放松</li>
+</ul>
+<h3 id="_9">肌肉细胞的"记忆"</h3>
+<p>虽然主要是神经适应，但肌肉细胞确实有一些长期变化：</p>
+<h4 id="_10">肌核数量增加</h4>
+<div class="codehilite"><pre><span></span><code>肌纤维横截面：
+
+训练前：
+|----o--------o--------|  (2个肌核)
+
+训练后：
+|--o---o---o---o---o--|  (5个肌核)
+
+停训后：
+|---o----o----o-------|  (3个肌核保留)
+         ↑
+    &quot;额外&quot;的肌核可保留10年以上
+</code></pre></div>
+
+<p>这些额外的肌核即使在停训后肌肉萎缩时也不会完全消失，为将来的"肌肉记忆"提供基础。</p>
+<h4 id="_11">表观遗传修饰</h4>
+<ul>
+<li>DNA甲基化模式改变</li>
+<li>组蛋白修饰</li>
+<li>某些基因表达"预设"</li>
+<li>可持续数年</li>
+</ul>
+<h3 id="_12">重新训练的优势</h3>
+<p>停训后重新开始训练时，恢复速度远快于初次训练：</p>
+<p>| 阶段 | 初次训练 | 重新训练 | 优势原因 |</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>初次训练</th>
+<th>重新训练</th>
+<th>优势原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>神经适应</td>
+<td>4-6周</td>
+<td>1-2周</td>
+<td>运动程序保留</td>
+</tr>
+<tr>
+<td>力量恢复</td>
+<td>8-12周</td>
+<td>3-4周</td>
+<td>神经募集快速重建</td>
+</tr>
+<tr>
+<td>肌肉围度</td>
+<td>12-16周</td>
+<td>6-8周</td>
+<td>肌核数量优势</td>
+</tr>
+<tr>
+<td>技术动作</td>
+<td>持续优化</td>
+<td>快速恢复</td>
+<td>小脑长期储存</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_13">实用健身建议</h2>
+<h3 id="_14">训练安排建议</h3>
+<h4 id="3">初学者方案（前3个月）</h4>
+<div class="codehilite"><pre><span></span><code>周一/三/五：全身训练
+
+- 深蹲 3组×12次
+- 俯卧撑/卧推 3组×10次
+- 引体向上/下拉 3组×8-10次
+- 平板支撑 3组×30-60秒
+- 有氧20分钟
+
+EPOC收益：★★★☆☆
+技能形成：★★★★★
+</code></pre></div>
+
+<h4 id="3_1">进阶方案（3个月后）</h4>
+<div class="codehilite"><pre><span></span><code>周一/四：上肢日
+周二/五：下肢日
+周三：HIIT
+周六：恢复性有氧
+周日：休息
+
+EPOC收益：★★★★★
+肌肉刺激：★★★★☆
+</code></pre></div>
+
+<h3 id="_15">营养时机策略</h3>
+<p>| 时间窗口 | 营养重点 | 具体建议 | 科学原理 |</p>
+<table>
+<thead>
+<tr>
+<th>时间窗口</th>
+<th>营养重点</th>
+<th>具体建议</th>
+<th>科学原理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>运动前2小时</td>
+<td>碳水为主</td>
+<td>燕麦、香蕉</td>
+<td>肝糖原储备</td>
+</tr>
+<tr>
+<td>运动前30分钟</td>
+<td>快速能量</td>
+<td>少量葡萄糖</td>
+<td>血糖稳定</td>
+</tr>
+<tr>
+<td>运动中</td>
+<td>水分电解质</td>
+<td>运动饮料</td>
+<td>防止脱水</td>
+</tr>
+<tr>
+<td>运动后30分钟</td>
+<td>蛋白+碳水</td>
+<td>3:1比例</td>
+<td>合成窗口期</td>
+</tr>
+<tr>
+<td>运动后2-4小时</td>
+<td>完整餐食</td>
+<td>均衡营养</td>
+<td>持续恢复</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_16">常见误区澄清</h3>
+<h4 id="1_1">误区1：必须练到肌肉酸痛才有效</h4>
+<p><strong>真相</strong>：酸痛不等于有效，渐进超负荷才是关键</p>
+<h4 id="2_1">误区2：减脂必须做有氧</h4>
+<p><strong>真相</strong>：力量训练的EPOC效应更利于长期减脂</p>
+<h4 id="3_2">误区3：停练肌肉会变脂肪</h4>
+<p><strong>真相</strong>：肌肉和脂肪是完全不同的组织，不会相互转化</p>
+<h4 id="4">误区4：女性练力量会变"金刚芭比"</h4>
+<p><strong>真相</strong>：女性睾酮水平仅为男性的1/10-1/20，很难练出大块肌肉</p>
+<h3 id="_17">防止运动损伤</h3>
+<div class="codehilite"><pre><span></span><code>损伤预防金字塔：
+
+        /\
+       /  \  技术规范
+      /    \ （最重要）
+     /______\
+    /        \ 充分热身
+   /          \（重要）
+  /____________\
+ /              \ 循序渐进
+/                \（基础）
+━━━━━━━━━━━━━━━━━━
+</code></pre></div>
+
+<ol>
+<li>
+<p><strong>技术优先于重量</strong>
+   - 宁轻勿假
+   - 动作标准是前提</p>
+</li>
+<li>
+<p><strong>充分热身程序</strong>
+   - 5-10分钟有氧
+   - 动态拉伸
+   - 递增组激活</p>
+</li>
+<li>
+<p><strong>遵循10%原则</strong>
+   - 每周训练量增加不超过10%
+   - 给身体适应时间</p>
+</li>
+</ol>
+<h2 id="_18">今日收获</h2>
+<p>李明完成了今天的训练，一边做着拉伸一边想：原来身体这台"机器"如此精妙。乳酸不是敌人而是朋友，EPOC让减脂事半功倍，而那些看似消失的肌肉记忆，其实一直潜伏在神经系统深处，等待着被重新唤醒。</p>
+<p>看着健身房里挥汗如雨的同事们，他意识到，科学健身不仅仅是为了更好的身材，更是一种对生命机能的深度理解和优化。每一次训练，都是与百万年进化形成的生理机制的对话。</p>
+<h3 id="_19">关键要点回顾</h3>
+<ol>
+<li><strong>乳酸是能量中转站，不是疲劳物质</strong></li>
+<li><strong>DOMS源于微损伤和炎症，与乳酸无关</strong></li>
+<li><strong>HIIT和力量训练的EPOC效应最显著</strong></li>
+<li><strong>肌肉记忆主要储存在神经系统</strong></li>
+<li><strong>肌核增加为重新训练提供优势</strong></li>
+<li><strong>科学训练需要循序渐进</strong></li>
+</ol>
+<p>明天，当你走进健身房时，不妨用今天学到的知识，重新审视每一个动作、每一次呼吸。你的身体，远比你想象的更加智慧。</p>
+<hr />
+<p><a href="chapter6.html">⬅ Chapter 6: 下午茶歇</a> | <a href="index.html">目录</a> | <a href="chapter8.html">Chapter 8: 晚餐准备 ➡</a></p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter6.html" class="nav-link prev">← Chapter 6: 下午茶歇 (15:00-16:00)</a><a href="chapter8.html" class="nav-link next">Chapter 8: 晚餐准备 (19:00-20:00) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

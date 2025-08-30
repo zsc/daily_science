@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 12: 深夜入眠 (23:00-24:00)</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-12-2300-2400">Chapter 12: 深夜入眠 (23:00-24:00)</h1>
+<blockquote>
+<p>当城市渐渐安静下来，王芳躺在床上却毫无睡意。窗外偶尔传来的汽车声、楼上邻居的脚步声，甚至自己的心跳声都格外清晰。她看了一眼手机——23:15，明天还要早起开会，焦虑感让她更加清醒了。</p>
+</blockquote>
+<h2 id="_1">今夜为何无眠</h2>
+<p>王芳翻了个身，枕头下的手机屏幕又亮了——是购物APP的推送通知。她忍不住点开看了一眼，然后又懊恼地放下。"不能再看手机了"，她对自己说，可是越想入睡，反而越清醒。</p>
+<p>她想起白天同事推荐的助眠方法：数羊、冥想、听白噪音……到底哪个有用？失眠背后的科学原理又是什么？</p>
+<h2 id="rem">一、睡眠周期与REM睡眠：大脑的夜间维护</h2>
+<h3 id="_2">睡眠的五个阶段</h3>
+<p>人类的睡眠并非简单的"睡着"和"醒来"两种状态，而是由多个周期组成的复杂过程：</p>
+<div class="codehilite"><pre><span></span><code>    睡眠周期示意图 (约90分钟一个循环)
+
+    清醒 ─────────────────────────────────
+         \
+          \  Stage 1 (入睡期, 5-10分钟)
+           \___________
+                       \  Stage 2 (浅睡期, 10-25分钟)  
+                        \___________
+                                    \  Stage 3-4 (深睡期, 20-40分钟)
+                                     \___________
+                                                 \  REM睡眠 (10-60分钟)
+                                                  \_____/
+
+    一夜约4-6个周期，REM睡眠逐渐增长
+</code></pre></div>
+
+<h3 id="_3">各阶段的生理特征</h3>
+<p>| 睡眠阶段 | 脑波特征 | 生理表现 | 主要功能 |</p>
+<table>
+<thead>
+<tr>
+<th>睡眠阶段</th>
+<th>脑波特征</th>
+<th>生理表现</th>
+<th>主要功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stage 1</td>
+<td>θ波(4-7Hz)</td>
+<td>肌肉放松，偶有抽动</td>
+<td>过渡期，易被唤醒</td>
+</tr>
+<tr>
+<td>Stage 2</td>
+<td>睡眠纺锤波</td>
+<td>体温下降，心率减慢</td>
+<td>记忆整合开始</td>
+</tr>
+<tr>
+<td>Stage 3-4</td>
+<td>δ波(&lt;4Hz)</td>
+<td>生长激素分泌</td>
+<td>身体修复，免疫增强</td>
+</tr>
+<tr>
+<td>REM</td>
+<td>类似清醒的β波</td>
+<td>快速眼动，肌肉瘫痪</td>
+<td>记忆巩固，情绪调节</td>
+</tr>
+</tbody>
+</table>
+<h3 id="rem_1">REM睡眠的神奇功能</h3>
+<p>REM（Rapid Eye Movement）睡眠期间，大脑的活跃程度几乎与清醒时相当，这就是为什么我们会做梦：</p>
+<ol>
+<li><strong>记忆重组</strong>：大脑将白天的短期记忆转化为长期记忆</li>
+<li><strong>情绪处理</strong>：处理和缓解情绪压力，这就是"睡一觉就好了"的科学依据</li>
+<li><strong>创造力激发</strong>：不同脑区的随机连接可能产生创新想法</li>
+<li><strong>大脑排毒</strong>：脑脊液流动增加，清除代谢废物（如β-淀粉样蛋白）</li>
+</ol>
+<h3 id="_4">睡眠不足的连锁反应</h3>
+<p>当睡眠被剥夺时，身体会优先补充深睡眠，但REM睡眠的缺失会导致：</p>
+<ul>
+<li>情绪调节能力下降（易怒、抑郁）</li>
+<li>学习能力降低（记忆巩固不足）</li>
+<li>创造力下降</li>
+<li>长期缺乏可能增加阿尔茨海默症风险</li>
+</ul>
+<h2 id="_5">二、失眠的认知行为疗法：重塑睡眠信念</h2>
+<h3 id="_6">失眠的恶性循环</h3>
+<div class="codehilite"><pre><span></span><code>    失眠焦虑循环
+
+         失眠
+          ↓
+    担心睡不着 ←─────┐
+          ↓         │
+    交感神经兴奋     │
+          ↓         │
+    皮质醇升高      │
+          ↓         │
+     更加清醒 ──────┘
+</code></pre></div>
+
+<h3 id="cbt-i">认知行为疗法(CBT-I)的核心策略</h3>
+<h4 id="1">1. 睡眠限制法</h4>
+<ul>
+<li><strong>原理</strong>：通过限制在床时间，提高睡眠效率</li>
+<li><strong>执行</strong>：</li>
+<li>记录一周实际睡眠时间（如5小时）</li>
+<li>限制在床时间为5.5小时</li>
+<li>当睡眠效率&gt;85%时，增加15分钟</li>
+<li>逐渐调整至理想睡眠时间</li>
+</ul>
+<h4 id="2">2. 刺激控制法</h4>
+<ul>
+<li><strong>目标</strong>：重建"床=睡眠"的条件反射</li>
+<li><strong>规则</strong>：</li>
+<li>只在困倦时上床</li>
+<li>20分钟内睡不着就起床</li>
+<li>床只用于睡眠（不看手机、不工作）</li>
+<li>固定起床时间，周末也不例外</li>
+</ul>
+<h4 id="3">3. 认知重构</h4>
+<ul>
+<li><strong>错误认知</strong>："我必须睡够8小时"</li>
+<li><strong>正确认知</strong>："睡眠质量比时长重要"</li>
+<li><strong>错误认知</strong>："失眠一夜会毁掉明天"</li>
+<li><strong>正确认知</strong>："人体有代偿机制，偶尔失眠影响有限"</li>
+</ul>
+<h3 id="_7">睡眠卫生习惯</h3>
+<p>| 时间段 | 建议行为 | 科学依据 |</p>
+<table>
+<thead>
+<tr>
+<th>时间段</th>
+<th>建议行为</th>
+<th>科学依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>睡前6小时</td>
+<td>避免咖啡因</td>
+<td>咖啡因半衰期5-6小时</td>
+</tr>
+<tr>
+<td>睡前3小时</td>
+<td>避免大餐</td>
+<td>消化系统活跃影响入睡</td>
+</tr>
+<tr>
+<td>睡前2小时</td>
+<td>调暗灯光</td>
+<td>促进褪黑素分泌</td>
+</tr>
+<tr>
+<td>睡前1小时</td>
+<td>远离屏幕</td>
+<td>减少蓝光刺激</td>
+</tr>
+<tr>
+<td>睡前30分钟</td>
+<td>降低室温至18-20°C</td>
+<td>体温下降促进困意</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_8">三、白噪音的助眠原理：声音的遮蔽效应</h2>
+<h3 id="_9">什么是白噪音？</h3>
+<p>王芳打开了手机上的白噪音APP，雨声、海浪声、风扇声……这些声音为什么能助眠？</p>
+<p>白噪音得名于"白光"——包含所有频率的光。同理，白噪音是在人耳可听范围内（20Hz-20kHz）各频率能量相等的声音：</p>
+<div class="codehilite"><pre><span></span><code>    不同噪音的频谱特征
+
+    能量
+     ↑
+     │ 白噪音：各频率能量相等
+     │ ═══════════════════════════
+     │
+     │ 粉噪音：低频多，高频少（更柔和）
+     │ ╲╲╲╲╲╲╲╲╲╲╲╲╲╲╲
+     │
+     │ 棕噪音：低频更多（像瀑布声）
+     │ ╲╲╲╲╲╲╲___________
+     │
+     └────────────────────────→ 频率
+       20Hz                  20kHz
+</code></pre></div>
+
+<h3 id="_10">白噪音助眠的科学机制</h3>
+<h4 id="1_1">1. 声音遮蔽效应</h4>
+<ul>
+<li><strong>原理</strong>：持续稳定的背景音掩盖突发噪音</li>
+<li><strong>类比</strong>：在安静房间里，水滴声很明显；在雨天，同样的水滴声被雨声掩盖</li>
+<li><strong>效果</strong>：减少因环境噪音导致的觉醒</li>
+</ul>
+<h4 id="2_1">2. 听觉适应</h4>
+<ul>
+<li><strong>现象</strong>：大脑会自动过滤持续不变的刺激</li>
+<li><strong>机制</strong>：听觉神经元的适应性降低敏感度</li>
+<li><strong>结果</strong>：白噪音逐渐"消失"，但仍能遮蔽其他声音</li>
+</ul>
+<h4 id="3_1">3. 注意力转移</h4>
+<ul>
+<li><strong>问题</strong>：失眠时大脑过度活跃，胡思乱想</li>
+<li><strong>解决</strong>：单调的白噪音占用部分注意力资源</li>
+<li><strong>效果</strong>：减少焦虑性思维，促进放松</li>
+</ul>
+<h3 id="_11">不同类型声音的助眠效果</h3>
+<p>| 声音类型 | 频率特征 | 适合人群 | 常见来源 |</p>
+<table>
+<thead>
+<tr>
+<th>声音类型</th>
+<th>频率特征</th>
+<th>适合人群</th>
+<th>常见来源</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>白噪音</td>
+<td>全频段均匀</td>
+<td>对突发噪音敏感者</td>
+<td>电风扇、空调、电视雪花</td>
+</tr>
+<tr>
+<td>粉噪音</td>
+<td>低频较多</td>
+<td>喜欢柔和声音者</td>
+<td>小雨、微风、心跳声</td>
+</tr>
+<tr>
+<td>棕噪音</td>
+<td>低频为主</td>
+<td>需要深度放松者</td>
+<td>瀑布、雷声、海浪</td>
+</tr>
+<tr>
+<td>自然音</td>
+<td>不规则变化</td>
+<td>压力大需要放松者</td>
+<td>森林、溪流、鸟鸣</td>
+</tr>
+<tr>
+<td>ASMR</td>
+<td>特定频率触发</td>
+<td>对特定声音敏感者</td>
+<td>耳语、敲击、摩擦</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_12">白噪音的使用建议</h3>
+<h4 id="_13">音量控制</h4>
+<ul>
+<li><strong>原则</strong>：40-50分贝（相当于图书馆的音量）</li>
+<li><strong>误区</strong>：音量过大反而刺激神经</li>
+<li><strong>技巧</strong>：能听到但不会主动关注的音量</li>
+</ul>
+<h4 id="_14">定时关闭</h4>
+<ul>
+<li><strong>原因</strong>：整夜播放可能影响深睡眠</li>
+<li><strong>建议</strong>：设置30-60分钟定时</li>
+<li><strong>机制</strong>：入睡后听觉敏感度自然下降</li>
+</ul>
+<h4 id="_15">个体差异</h4>
+<div class="codehilite"><pre><span></span><code>    对白噪音的反应类型
+
+    积极反应(60%)          中性(25%)          消极反应(15%)
+    ┌─────────┐         ┌─────────┐        ┌─────────┐
+    │ 快速放松 │         │ 无明显  │        │ 感到烦躁 │
+    │ 入睡改善 │         │ 效果    │        │ 注意力  │
+    │ 睡眠质量↑│         │         │        │ 被吸引  │
+    └─────────┘         └─────────┘        └─────────┘
+         ↓                    ↓                  ↓
+    继续使用            可以尝试           寻找其他方法
+</code></pre></div>
+
+<h2 id="_16">四、现代助眠科技</h2>
+<h3 id="_17">智能睡眠监测</h3>
+<p>王芳的智能手环显示昨晚深睡只有45分钟，这是怎么测出来的？</p>
+<h4 id="_18">动作感应原理</h4>
+<ul>
+<li><strong>加速度计</strong>：检测身体微动，判断睡眠阶段</li>
+<li><strong>心率变异性(HRV)</strong>：REM期心率波动大</li>
+<li><strong>体温监测</strong>：深睡期体温最低</li>
+</ul>
+<h3 id="_19">新兴助眠技术</h3>
+<p>| 技术类型 | 工作原理 | 效果评价 | 适用场景 |</p>
+<table>
+<thead>
+<tr>
+<th>技术类型</th>
+<th>工作原理</th>
+<th>效果评价</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>经颅电刺激</td>
+<td>微电流诱导脑波同步</td>
+<td>研究阶段，效果因人而异</td>
+<td>顽固性失眠</td>
+</tr>
+<tr>
+<td>智能床垫</td>
+<td>自动调节软硬度和温度</td>
+<td>改善睡眠舒适度</td>
+<td>睡眠环境敏感者</td>
+</tr>
+<tr>
+<td>睡眠呼吸机</td>
+<td>持续气道正压通气</td>
+<td>对睡眠呼吸暂停有效</td>
+<td>打鼾、呼吸暂停</td>
+</tr>
+<tr>
+<td>光照疗法灯</td>
+<td>模拟日出日落调节生物钟</td>
+<td>对时差、季节性失眠有效</td>
+<td>生物钟紊乱</td>
+</tr>
+<tr>
+<td>香薰助眠</td>
+<td>薰衣草等镇静成分</td>
+<td>轻度改善，主要是心理作用</td>
+<td>轻度失眠</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_20">💡 实用助眠小贴士</h2>
+<h3 id="_21">快速入睡技巧</h3>
+<h4 id="4-7-8">4-7-8呼吸法</h4>
+<div class="codehilite"><pre><span></span><code>    4-7-8 呼吸节奏
+
+    吸气(4秒)    屏息(7秒)       呼气(8秒)
+    ───────→    ─────────→    ────────────→
+    鼻吸气       憋住不动        嘴巴呼气(发嘘声)
+
+    重复3-4个循环，激活副交感神经
+</code></pre></div>
+
+<h4 id="_22">渐进式肌肉放松</h4>
+<ol>
+<li><strong>脚趾</strong>：紧绷5秒→放松30秒</li>
+<li><strong>小腿</strong>：紧绷5秒→放松30秒</li>
+<li><strong>大腿</strong>：紧绷5秒→放松30秒</li>
+<li>逐步向上至头部</li>
+<li><strong>原理</strong>：肌肉放松后血管扩张，体温下降，促进困意</li>
+</ol>
+<h4 id="_23">认知技巧</h4>
+<ul>
+<li><strong>倒数法</strong>：从300开始，每次减3（占用工作记忆，阻断焦虑）</li>
+<li><strong>想象法</strong>：详细想象一个平静场景（激活默认模式网络）</li>
+<li><strong>接纳法</strong>：告诉自己"睡不着也没关系"（降低睡眠压力）</li>
+</ul>
+<h3 id="_24">睡眠环境优化</h3>
+<div class="codehilite"><pre><span></span><code>    理想睡眠环境参数
+
+    温度：18-20°C ────┐
+                      │
+    湿度：40-60% ─────┼──→ 深睡眠
+                      │     质量↑
+    噪音：&lt;30dB ──────│
+                      │
+    光照：&lt;5 lux ─────┘
+</code></pre></div>
+
+<h3 id="_25">建立个人睡眠档案</h3>
+<p>| 记录项目 | 目的 | 改进方向 |</p>
+<table>
+<thead>
+<tr>
+<th>记录项目</th>
+<th>目的</th>
+<th>改进方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>入睡时间</td>
+<td>找出最佳睡眠窗口</td>
+<td>固定作息</td>
+</tr>
+<tr>
+<td>醒来次数</td>
+<td>评估睡眠连续性</td>
+<td>改善环境</td>
+</tr>
+<tr>
+<td>日间精神</td>
+<td>判断睡眠质量</td>
+<td>调整时长</td>
+</tr>
+<tr>
+<td>咖啡因摄入</td>
+<td>找出影响因素</td>
+<td>控制时间</td>
+</tr>
+<tr>
+<td>运动情况</td>
+<td>关联睡眠质量</td>
+<td>规律运动</td>
+</tr>
+</tbody>
+</table>
+<h2 id="vs">📊 睡眠迷思 vs 科学事实</h2>
+<p>| 常见迷思 | 科学事实 |</p>
+<table>
+<thead>
+<tr>
+<th>常见迷思</th>
+<th>科学事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"酒精助眠"</td>
+<td>酒精抑制REM睡眠，降低睡眠质量</td>
+</tr>
+<tr>
+<td>"周末补觉能还睡眠债"</td>
+<td>打乱生物钟，周一更难起床</td>
+</tr>
+<tr>
+<td>"老年人需要睡眠少"</td>
+<td>需求相同，但睡眠效率下降</td>
+</tr>
+<tr>
+<td>"打呼噜说明睡得香"</td>
+<td>可能是睡眠呼吸暂停的信号</td>
+</tr>
+<tr>
+<td>"运动后立即睡觉更香"</td>
+<td>体温过高反而难以入睡</td>
+</tr>
+<tr>
+<td>"褪黑素是安眠药"</td>
+<td>只调节生物钟，不是镇静剂</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_26">尾声：新的一天</h2>
+<p>凌晨00:30，王芳终于感到了困意。她放下手机，调暗了床头灯，打开白噪音APP设置了30分钟定时。雨声轻柔地响起，她闭上眼睛，开始4-7-8呼吸法……</p>
+<p>窗外的城市依然有零星的灯光，但对王芳来说，今天已经结束了。在REM睡眠中，她的大脑正在整理这一天的记忆——早晨的咖啡香、地铁的拥挤、办公室的忙碌、晚上学到的睡眠知识……</p>
+<p>这些记忆碎片将在睡眠中重组、巩固，成为她经验的一部分。而此时，在城市的另一端，李明的闹钟将在5个小时后响起，开始新的一天。</p>
+<p>生活就是这样循环往复，而科学就藏在每一个看似平常的瞬间里。了解这些原理，不仅满足了我们的好奇心，更能帮助我们更好地生活。</p>
+<p>今晚，祝你好梦。</p>
+<hr />
+<h2 id="_27">本章要点回顾</h2>
+<p>✅ <strong>睡眠是主动过程</strong>：大脑在夜间进行记忆整理和废物清除<br />
+✅ <strong>认知行为疗法</strong>：通过改变信念和行为模式改善失眠<br />
+✅ <strong>白噪音原理</strong>：声音遮蔽效应减少环境干扰<br />
+✅ <strong>个体化方案</strong>：找到适合自己的助眠方法<br />
+✅ <strong>睡眠卫生</strong>：规律作息比偶尔补觉更重要</p>
+<hr />
+<p><em>下一章：<a href="chapter13.html">Chapter 13: 衣物中的高科技</a></em></p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter11.html" class="nav-link prev">← Chapter 11: 睡前准备 (22:00-23:00)</a><a href="chapter13.html" class="nav-link next">Chapter 13: 衣物中的高科技 →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

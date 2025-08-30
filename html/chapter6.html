@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 6: 下午茶歇 (15:00-16:00)</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-6-1500-1600">Chapter 6: 下午茶歇 (15:00-16:00)</h1>
+<blockquote>
+<p>主角：王芳（CBD女白领）
+场景：奶茶店的午后时光</p>
+</blockquote>
+<h2 id="_1">大纲</h2>
+<h3 id="_2">故事引入</h3>
+<ul>
+<li>王芳和同事们的下午茶时间</li>
+<li>奶茶店的热闹场景</li>
+<li>同事感冒引发的健康话题</li>
+</ul>
+<h3 id="_3">科学主题</h3>
+<ol>
+<li>
+<p><strong>糖分与多巴胺奖赏回路</strong>
+   - 为什么我们对甜食"上瘾"
+   - 血糖波动与情绪
+   - 代糖的利与弊</p>
+</li>
+<li>
+<p><strong>感冒病毒的传播途径</strong>
+   - 飞沫传播vs气溶胶传播
+   - 病毒在物体表面的存活时间
+   - 口罩的过滤原理</p>
+</li>
+<li>
+<p><strong>维生素C与免疫系统</strong>
+   - 维C的真实作用
+   - 免疫系统的多层防线
+   - 营养补充剂的科学依据</p>
+</li>
+</ol>
+<h3 id="_4">实用贴士</h3>
+<ul>
+<li>如何科学控糖</li>
+<li>办公室防感冒指南</li>
+<li>免疫力提升的正确方法</li>
+</ul>
+<hr />
+<h2 id="_5">正文</h2>
+<h3 id="1500-">15:00 - 茶歇时光的小确幸</h3>
+<p>下午三点，王芳伸了个懒腰，从电脑屏幕前抬起头。办公室里弥漫着一股慵懒的气息，这是每天最容易犯困的时刻。</p>
+<p>"走啦，喝奶茶去！"同事小李招呼着，"新开的那家店今天有优惠。"</p>
+<p>一行人浩浩荡荡地走向电梯。王芳注意到小李戴着口罩，声音有些沙哑。</p>
+<p>"感冒了？"王芳关切地问。</p>
+<p>"嗯，这两天降温，一不小心就中招了。"小李咳嗽了两声，"不过不严重，就是嗓子有点不舒服。"</p>
+<p>奶茶店里人声鼎沸，空气中飘着奶香和茶香。王芳点了一杯"芋泥波波奶茶，七分甜"，看着店员熟练地调制。透明的杯子里，紫色的芋泥、Q弹的珍珠、醇厚的奶茶层次分明。</p>
+<p>"你们知道吗，"旁边学医的同事小张突然说道，"喝奶茶的快乐其实是有科学依据的。"</p>
+<h3 id="_6">甜蜜的陷阱：糖分与大脑的化学反应</h3>
+<p>"每次心情不好就想喝奶茶，"王芳深有感触，"喝完确实会开心一些。"</p>
+<p>小张解释道："这就是多巴胺奖赏回路在起作用。"</p>
+<h4 id="_7">大脑的快乐密码</h4>
+<div class="codehilite"><pre><span></span><code>   糖分摄入 → 多巴胺系统激活
+        ↓
+   [大脑奖赏中枢]
+   ┌─────────────┐
+   │  VTA区域    │ ← 腹侧被盖区
+   │     ↓       │
+   │  伏隔核     │ ← 快感中心
+   │     ↓       │
+   │  前额叶皮层 │ ← 决策中心
+   └─────────────┘
+        ↓
+   愉悦感 + 想要更多
+</code></pre></div>
+
+<p>当我们摄入糖分时，舌头上的甜味感受器会向大脑发送信号。大脑的腹侧被盖区（VTA）开始释放多巴胺，这种神经递质会激活伏隔核——大脑的"快感中心"。</p>
+<p>"但问题是，"小张继续说，"这种快乐是短暂的。"</p>
+<h4 id="_8">血糖过山车</h4>
+<p>一杯500毫升的全糖奶茶含有约60克糖，相当于13块方糖。这些糖分会导致血糖急剧上升：</p>
+<div class="codehilite"><pre><span></span><code>血糖变化曲线：
+
+血糖值↑
+  180 │     ╱╲ 
+  160 │    ╱  ╲    血糖峰值
+  140 │   ╱    ╲
+  120 │  ╱      ╲___
+  100 │ ╱           ╲___  低血糖期
+   80 │╱                 ╲___
+   60 └────┬────┬────┬────┬────→ 时间
+       0   30   60   90  120 (分钟)
+
+  喝奶茶  峰值  胰岛素  疲倦期
+</code></pre></div>
+
+<p>"这就是为什么喝完奶茶一小时后，反而会觉得更累。"小张说，"血糖的剧烈波动会让人情绪不稳定。"</p>
+<h4 id="_9">代糖的两面性</h4>
+<p>| 甜味剂类型 | 甜度(蔗糖=1) | 热量 | 优点 | 缺点 |</p>
+<table>
+<thead>
+<tr>
+<th>甜味剂类型</th>
+<th>甜度(蔗糖=1)</th>
+<th>热量</th>
+<th>优点</th>
+<th>缺点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>蔗糖</td>
+<td>1</td>
+<td>4卡/克</td>
+<td>口感好</td>
+<td>热量高、升糖快</td>
+</tr>
+<tr>
+<td>阿斯巴甜</td>
+<td>200</td>
+<td>4卡/克</td>
+<td>用量少</td>
+<td>高温分解</td>
+</tr>
+<tr>
+<td>赤藓糖醇</td>
+<td>0.7</td>
+<td>0.2卡/克</td>
+<td>不升糖</td>
+<td>大量摄入腹泻</td>
+</tr>
+<tr>
+<td>甜菊糖</td>
+<td>300</td>
+<td>0</td>
+<td>天然来源</td>
+<td>后味微苦</td>
+</tr>
+<tr>
+<td>三氯蔗糖</td>
+<td>600</td>
+<td>0</td>
+<td>稳定性好</td>
+<td>可能影响肠道菌群</td>
+</tr>
+</tbody>
+</table>
+<p>"0卡糖虽然不含热量，"王芳看着手机上的营养成分表，"但好像也有争议？"</p>
+<p>"确实，"小张点头，"代糖虽然不直接提供热量，但可能会：</p>
+<ol>
+<li>干扰肠道菌群平衡</li>
+<li>让大脑产生'错误信号'，反而增加对真糖的渴望</li>
+<li>某些代糖（如赤藓糖醇）大量摄入会导致腹泻"</li>
+</ol>
+<h3 id="_10">看不见的敌人：感冒病毒的传播</h3>
+<p>小李又咳嗽了几声，赶紧用纸巾捂住口鼻。"别担心，我戴着口罩呢。"</p>
+<p>"说到这个，"小张作为医学生又来了兴致，"你们知道感冒病毒是怎么传播的吗？"</p>
+<h4 id="_11">三种传播途径</h4>
+<div class="codehilite"><pre><span></span><code><span class="err">病毒传播示意图：</span>
+
+<span class="mf">1.</span><span class="w"> </span><span class="err">飞沫传播（</span><span class="mi">1</span><span class="o">-</span><span class="mi">2</span><span class="err">米）</span>
+<span class="w">   </span><span class="err">感染者</span><span class="w"> </span><span class="o">--</span><span class="err">咳嗽</span><span class="o">--&gt;</span><span class="w"> </span><span class="err">●●●●●</span><span class="w"> </span><span class="o">--&gt;</span><span class="w"> </span><span class="err">易感者</span>
+<span class="w">           </span><span class="err">喷嚏</span><span class="w">    </span><span class="err">大飞沫</span>
+<span class="w">                  </span><span class="p">(</span><span class="o">&gt;</span><span class="mi">5</span><span class="err">微米</span><span class="p">)</span>
+
+<span class="mf">2.</span><span class="w"> </span><span class="err">气溶胶传播（可悬浮数小时）</span>
+<span class="w">   </span><span class="err">感染者</span><span class="w"> </span><span class="o">--</span><span class="err">呼吸</span><span class="o">--&gt;</span><span class="w"> </span><span class="err">∙∙∙∙∙</span><span class="w"> </span><span class="o">--&gt;</span><span class="w"> </span><span class="err">易感者</span>
+<span class="w">           </span><span class="err">说话</span><span class="w">    </span><span class="err">小飞沫</span>
+<span class="w">                  </span><span class="p">(</span><span class="o">&lt;</span><span class="mi">5</span><span class="err">微米</span><span class="p">)</span>
+
+<span class="mf">3.</span><span class="w"> </span><span class="err">接触传播</span>
+<span class="w">   </span><span class="err">感染者</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="err">污染物体表面</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="err">手</span><span class="w"> </span><span class="o">-&gt;</span><span class="w"> </span><span class="err">口鼻眼</span>
+</code></pre></div>
+
+<p>"普通感冒主要通过飞沫传播，"小张解释，"咳嗽时，飞沫速度可达50米/秒，能飞出1-2米远。"</p>
+<h4 id="_12">病毒的生存时间</h4>
+<p>不同材质表面上，病毒的存活时间差异很大：</p>
+<p>| 表面材质 | 新冠病毒 | 流感病毒 | 鼻病毒 |</p>
+<table>
+<thead>
+<tr>
+<th>表面材质</th>
+<th>新冠病毒</th>
+<th>流感病毒</th>
+<th>鼻病毒</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>塑料</td>
+<td>72小时</td>
+<td>48小时</td>
+<td>3小时</td>
+</tr>
+<tr>
+<td>不锈钢</td>
+<td>48小时</td>
+<td>24小时</td>
+<td>2小时</td>
+</tr>
+<tr>
+<td>纸张</td>
+<td>3小时</td>
+<td>12小时</td>
+<td>1小时</td>
+</tr>
+<tr>
+<td>铜</td>
+<td>4小时</td>
+<td>8小时</td>
+<td>2小时</td>
+</tr>
+<tr>
+<td>空气中</td>
+<td>3小时</td>
+<td>数小时</td>
+<td>3小时</td>
+</tr>
+</tbody>
+</table>
+<p>"这就是为什么要勤洗手，"王芳恍然大悟，"门把手、电梯按钮这些地方最危险。"</p>
+<h4 id="_13">口罩的防护原理</h4>
+<div class="codehilite"><pre><span></span><code>口罩过滤机制：
+
+空气流 →→→→→→→→→→→→→→→
+        ┌─────────────┐
+病毒    │  外层：防水  │
+飞沫 ●  │  ║║║║║║║║║  │  拦截大飞沫
+  ↓     │             │
+气溶胶∙ │  中层：熔喷布│  
+  ↓     │  ≈≈≈≈≈≈≈≈≈  │  静电吸附
+细菌 ○  │  静电纤维层  │  布朗运动截留
+  ✗     │             │
+        │  内层：吸湿  │
+        │  ║║║║║║║║║  │  舒适层
+        └─────────────┘
+           ↓ ↓ ↓ ↓
+        过滤后的空气
+</code></pre></div>
+
+<p>"医用外科口罩能过滤95%的飞沫，"小张说，"但要正确佩戴：</p>
+<ol>
+<li>分清正反面（有颜色的朝外）</li>
+<li>压紧鼻夹，确保密合</li>
+<li>不要反复使用，一般4-6小时更换"</li>
+</ol>
+<h3 id="c">免疫卫士：维生素C的真相</h3>
+<p>"我每天都吃维C片，"另一位同事说，"感觉确实少感冒了。"</p>
+<p>"维C确实对免疫系统有帮助，"小张说，"但它的作用常常被夸大了。"</p>
+<h4 id="_14">免疫系统的三道防线</h4>
+<div class="codehilite"><pre><span></span><code>人体免疫防线：
+
+第一道：物理化学屏障
+┌──────────────────────┐
+│  皮肤（物理屏障）      │
+│  胃酸（pH 1-2）       │
+│  黏液（困住病原体）    │
+│  泪液、唾液（溶菌酶）  │
+└──────────────────────┘
+         ↓ 突破
+
+第二道：先天免疫
+┌──────────────────────┐
+│  白细胞：            │
+│  • 中性粒细胞（吞噬）  │
+│  • 巨噬细胞（清道夫）  │
+│  • NK细胞（杀伤）     │
+│  炎症反应（红肿热痛）  │
+└──────────────────────┘
+         ↓ 未能清除
+
+第三道：适应性免疫
+┌──────────────────────┐
+│  T细胞：             │
+│  • CD4+（辅助）      │
+│  • CD8+（杀伤）      │
+│  B细胞：             │
+│  • 产生抗体          │
+│  • 免疫记忆          │
+└──────────────────────┘
+</code></pre></div>
+
+<h4 id="c_1">维生素C的实际作用</h4>
+<p>维生素C在免疫系统中确实扮演重要角色：</p>
+<ol>
+<li><strong>抗氧化作用</strong>：清除自由基，保护免疫细胞</li>
+<li><strong>促进白细胞功能</strong>：增强吞噬能力</li>
+<li><strong>维持上皮屏障</strong>：参与胶原蛋白合成</li>
+<li><strong>调节炎症反应</strong>：适度的炎症有利于清除病原体</li>
+</ol>
+<p>"但是，"小张强调，"大剂量维C并不能预防感冒，只能略微缩短病程。"</p>
+<h4 id="_15">营养素的协同作用</h4>
+<p>| 营养素 | 免疫功能 | 食物来源 | 日推荐量 |</p>
+<table>
+<thead>
+<tr>
+<th>营养素</th>
+<th>免疫功能</th>
+<th>食物来源</th>
+<th>日推荐量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>维生素C</td>
+<td>抗氧化、白细胞功能</td>
+<td>柑橘、猕猴桃</td>
+<td>100mg</td>
+</tr>
+<tr>
+<td>维生素D</td>
+<td>调节免疫反应</td>
+<td>日晒、鱼类</td>
+<td>15μg</td>
+</tr>
+<tr>
+<td>锌</td>
+<td>T细胞发育</td>
+<td>牡蛎、牛肉</td>
+<td>11mg(男)/8mg(女)</td>
+</tr>
+<tr>
+<td>硒</td>
+<td>抗氧化酶活性</td>
+<td>巴西坚果</td>
+<td>55μg</td>
+</tr>
+<tr>
+<td>益生菌</td>
+<td>肠道免疫</td>
+<td>酸奶、泡菜</td>
+<td>10^9-10^10 CFU</td>
+</tr>
+</tbody>
+</table>
+<p>"免疫力是个系统工程，"王芳若有所思，"不是吃个维C片就能解决的。"</p>
+<h3 id="_16">科学防护：办公室健康指南</h3>
+<p>回到办公室后，王芳开始整理今天学到的知识，制定了一份实用的健康计划。</p>
+<h4 id="_17">控糖策略</h4>
+<ol>
+<li>
+<p><strong>选择时机</strong>：
+   - 最佳时间：运动后30分钟内（肌肉优先利用糖分）
+   - 避免时间：空腹或临睡前</p>
+</li>
+<li>
+<p><strong>聪明搭配</strong>：</p>
+</li>
+</ol>
+<div class="codehilite"><pre><span></span><code>降低血糖波动的方法：
+
+先吃 → 蛋白质/脂肪 → 延缓胃排空
+     ↓
+再吃 → 膳食纤维 → 减缓糖吸收
+     ↓
+最后 → 碳水化合物 → 血糖平稳上升
+</code></pre></div>
+
+<ol start="3">
+<li><strong>份量控制</strong>：
+   - 奶茶选择：小杯、三分甜、少加料
+   - 每周限制：不超过2次
+   - 补偿措施：增加当天运动量</li>
+</ol>
+<h4 id="_18">办公室防感冒清单</h4>
+<p><strong>日常预防</strong>：</p>
+<ul>
+<li>[ ] 每2小时开窗通风10分钟</li>
+<li>[ ] 使用免洗消毒液（75%酒精）</li>
+<li>[ ] 不用手触摸口鼻眼</li>
+<li>[ ] 与感冒同事保持1米以上距离</li>
+<li>[ ] 每天更换口罩</li>
+</ul>
+<p><strong>环境消毒</strong>：</p>
+<div class="codehilite"><pre><span></span><code>高频接触区域消毒频率：
+
+门把手  ████████████ 每2小时
+键盘    ████████     每天2次  
+鼠标    ████████     每天2次
+手机    ████████████ 每2小时
+水杯    ████         每天1次
+</code></pre></div>
+
+<h4 id="_19">免疫力提升方案</h4>
+<p><strong>营养均衡</strong>（每日）：</p>
+<ul>
+<li>5份蔬果（400g）：2份深绿色 + 1份橙黄色 + 2份其他</li>
+<li>优质蛋白：鱼肉蛋奶豆，掌心大小 × 3</li>
+<li>全谷物：燕麦、糙米、全麦面包</li>
+<li>坚果：一小把（30g）</li>
+</ul>
+<p><strong>生活方式</strong>：</p>
+<ul>
+<li>睡眠：7-8小时，固定作息</li>
+<li>运动：每周150分钟中等强度</li>
+<li>压力管理：冥想、深呼吸、瑜伽</li>
+<li>补水：每天8杯水（1.5-2L）</li>
+</ul>
+<h3 id="1600-">16:00 - 知识的力量</h3>
+<p>下午茶时间结束了，王芳带着满满的收获回到工位。她把刚才学到的知识整理成笔记，分享到部门群里。</p>
+<p>"原来生活中处处都是科学，"她想，"了解这些原理，就能更好地照顾自己。"</p>
+<p>窗外的阳光斜斜地洒进办公室，给这个普通的下午增添了一丝温暖。王芳调整了一下坐姿，戴上防蓝光眼镜，继续投入工作。她决定今晚早点回家，给自己做一顿营养丰富的晚餐。</p>
+<p>毕竟，健康的身体才是奋斗的本钱。</p>
+<hr />
+<h2 id="_20">本章要点</h2>
+<h3 id="_21">核心知识</h3>
+<ul>
+<li>🧠 糖分通过多巴胺系统带来短暂快乐，但会导致血糖波动</li>
+<li>🦠 感冒病毒主要通过飞沫传播，正确佩戴口罩可有效防护</li>
+<li>💊 维生素C有助免疫，但不能预防感冒，需要营养素协同作用</li>
+</ul>
+<h3 id="_22">实用贴士</h3>
+<ul>
+<li>奶茶选三分甜，配合蛋白质食用，减少血糖波动</li>
+<li>办公室每2小时通风，高频接触区域定期消毒</li>
+<li>均衡饮食 + 充足睡眠 + 适度运动 = 最佳免疫力</li>
+</ul>
+<h3 id="_23">深度思考</h3>
+<p>科学素养不仅让我们理解"为什么"，更重要的是指导我们"怎么做"。在信息爆炸的时代，掌握基础的科学知识，才能在各种健康建议中去伪存真，找到真正适合自己的生活方式。</p>
+<hr />
+<p><em>下一章：<a href="chapter7.html">Chapter 7: 健身时间</a></em></p>
+            </article>
+            
+            <nav class="page-nav"><a href="chapter5.html" class="nav-link prev">← Chapter 5: 午餐社交 (12:00-13:00)</a><a href="chapter7.html" class="nav-link next">Chapter 7: 健身时间 (18:00-19:00) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>

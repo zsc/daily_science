@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="./">
+    <title>Chapter 1: 清晨觉醒</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/highlight.css">
+    <script src="assets/script.js" defer></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']],
+                processEscapes: false,
+                packages: {'[+]': ['noerrors', 'ams']}
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            loader: {
+                load: ['[tex]/noerrors', '[tex]/ams']
+            }
+        };
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>目录</h3>
+                <button id="sidebar-toggle" class="sidebar-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <div class="sidebar-search">
+                <input type="text" id="sidebar-search-input" placeholder="搜索..." autocomplete="off">
+            </div>
+            <div id="tree-container">
+                <nav class="tree-nav" role="tree">
+                    <div class="tree-item " >
+                        <a href="index.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">日常生活中的科学密码</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item active" >
+                        <a href="chapter1.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 1: 清晨觉醒</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter2.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 2: 早餐时光 (7:00-8:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter3.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 3: 通勤路上 (8:00-9:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter4.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 4: 办公室上午 (9:00-12:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter5.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 5: 午餐社交 (12:00-13:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter6.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 6: 下午茶歇 (15:00-16:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter7.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 7: 健身时间 (18:00-19:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter8.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 8: 晚餐准备 (19:00-20:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter9.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 9: 家庭时光 (20:00-21:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter10.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 10: 数字娱乐 (21:00-22:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter11.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 11: 睡前准备 (22:00-23:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter12.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 12: 深夜入眠 (23:00-24:00)</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter13.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 13: 衣物中的高科技</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter14.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 14: 居住环境的隐形守护</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter15.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 15: 节日中的化学反应</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="chapter16.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Chapter 16: 现代出行的科技支撑</span>
+                        </a>
+                    </div>
+                
+                    <div class="tree-item " >
+                        <a href="CLAUDE.html" class="tree-link">
+                            <span class="tree-icon">📄</span>
+                            <span class="tree-title">Untitled</span>
+                        </a>
+                    </div>
+                </nav>
+            </div>
+        </nav>
+        
+        <main class="content">
+            <article>
+                <h1 id="chapter-1">Chapter 1: 清晨觉醒</h1>
+<blockquote>
+<p>6:00-7:00 | 主角：李明（中关村IT男）</p>
+</blockquote>
+<h2 id="_1">📖 故事引入</h2>
+<p>清晨6点，北京的天空刚露出一丝鱼肚白。</p>
+<p>李明的卧室里，智能闹钟的屏幕悄然亮起，显示着"6:00"。与传统闹钟不同，它没有立即发出刺耳的铃声，而是先启动了床头的唤醒灯，模拟日出的光线逐渐变亮。</p>
+<p>"嗯……"李明在被窝里翻了个身。这时，闹钟开始播放轻柔的自然音——海浪拍打沙滩的声音，音量从几乎听不见慢慢增强。</p>
+<p>6点05分，窗帘缓缓自动拉开，真正的晨光洒进房间。空气净化器检测到光线变化，自动从睡眠模式切换到清晨模式，风速略微加大。恒温器将室温从睡眠时的22°C逐渐调高到24°C。</p>
+<p>李明睁开眼睛，没有往常被突然吵醒的烦躁感。他伸了个懒腰，拿起手机查看睡眠监测："深度睡眠3小时12分钟，REM睡眠1小时48分钟，睡眠质量评分：85分。"</p>
+<p>"还不错。"他自言自语道，起身走向洗手间。镜子上方的LED灯自动亮起，色温调节到5000K的自然光。他注意到自己的气色比前几天好了不少——最近调整了作息，不再熬夜写代码到凌晨两点。</p>
+<p>洗漱完毕，李明走到阳台做了几个深呼吸。清晨的空气虽然有些雾霾，但比起深夜的室内空气还是清新许多。他的智能手表震动了一下，提醒道："检测到您已清醒，建议接受15分钟晨光照射，有助于调节生物节律。今日日出时间：6:18。"</p>
+<h2 id="_2">🔬 科学解密</h2>
+<h3 id="_3">一、生物钟与褪黑素的分泌机制</h3>
+<p>我们的身体里有一个精密的"时钟"——昼夜节律系统（Circadian Rhythm），主要由大脑中的视交叉上核（SCN）控制。这个系统如何知道现在是白天还是黑夜呢？</p>
+<h4 id="_4">褪黑素的工作原理</h4>
+<div class="codehilite"><pre><span></span><code>        白天                          夜晚
+         ↓                            ↓
+    光线进入眼睛                  光线减少
+         ↓                            ↓
+    视网膜感光细胞                信号传递到松果体
+         ↓                            ↓
+    抑制松果体                    开始分泌褪黑素
+         ↓                            ↓
+    褪黑素水平低                  褪黑素水平升高
+         ↓                            ↓
+      保持清醒                      产生睡意
+</code></pre></div>
+
+<p>褪黑素（Melatonin）是松果体分泌的一种激素，它的分泌规律呈现明显的昼夜节律：</p>
+<p>| 时间段 | 褪黑素水平 | 身体状态 | 实际浓度(pg/ml) |</p>
+<table>
+<thead>
+<tr>
+<th>时间段</th>
+<th>褪黑素水平</th>
+<th>身体状态</th>
+<th>实际浓度(pg/ml)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6:00</td>
+<td>开始下降</td>
+<td>逐渐清醒</td>
+<td>40-60</td>
+</tr>
+<tr>
+<td>9:00</td>
+<td>最低水平</td>
+<td>完全清醒</td>
+<td>10-20</td>
+</tr>
+<tr>
+<td>15:00</td>
+<td>维持低位</td>
+<td>精力充沛</td>
+<td>10-20</td>
+</tr>
+<tr>
+<td>21:00</td>
+<td>开始上升</td>
+<td>产生睡意</td>
+<td>30-50</td>
+</tr>
+<tr>
+<td>23:00</td>
+<td>快速上升</td>
+<td>准备入睡</td>
+<td>60-80</td>
+</tr>
+<tr>
+<td>3:00</td>
+<td>达到峰值</td>
+<td>深度睡眠</td>
+<td>80-120</td>
+</tr>
+</tbody>
+</table>
+<p>有趣的是，褪黑素不仅调节睡眠，还具有：</p>
+<ul>
+<li><strong>抗氧化作用</strong>：清除自由基，延缓衰老</li>
+<li><strong>免疫调节</strong>：增强免疫系统功能</li>
+<li><strong>体温调节</strong>：夜间体温下降1-2°C</li>
+</ul>
+<h3 id="_5">二、晨光对皮质醇的影响</h3>
+<p>皮质醇（Cortisol）被称为"压力激素"，但它在早晨扮演着"唤醒激素"的角色。</p>
+<h4 id="_6">皮质醇的晨间高峰</h4>
+<div class="codehilite"><pre><span></span><code>皮质醇水平变化曲线：
+
+30 μg/dL |    ★ (觉醒反应峰值)
+         |   ╱ ╲
+25       |  ╱   ╲
+         | ╱     ╲
+20       |★       ╲___
+         |         ╲   ╲___
+15       |          ╲      ╲___
+         |           ╲         ╲___
+10       |            ╲            ╲___
+         |             ╲               ╲★
+5        |              ╲_______________╱
+         |________________________________
+         0  3  6  9  12  15  18  21  24 (时)
+</code></pre></div>
+
+<p><strong>皮质醇觉醒反应（CAR）</strong>：</p>
+<ul>
+<li>醒来后30-45分钟内，皮质醇水平会增加50-160%</li>
+<li>这种激增帮助身体从睡眠状态切换到清醒状态</li>
+<li>提供能量应对即将到来的日常活动</li>
+</ul>
+<p>晨光如何影响皮质醇？</p>
+<ol>
+<li><strong>光线刺激</strong>：470nm蓝光最有效激活视网膜感光神经节细胞</li>
+<li><strong>信号传递</strong>：视交叉上核→下丘脑→垂体→肾上腺</li>
+<li><strong>激素分泌</strong>：肾上腺皮质释放皮质醇</li>
+</ol>
+<h4 id="_7">皮质醇的生理作用</h4>
+<p>| 功能类别 | 具体作用 | 早晨表现 |</p>
+<table>
+<thead>
+<tr>
+<th>功能类别</th>
+<th>具体作用</th>
+<th>早晨表现</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>能量代谢</td>
+<td>促进糖原分解、糖异生</td>
+<td>血糖升高，提供能量</td>
+</tr>
+<tr>
+<td>心血管</td>
+<td>提高血压、心率</td>
+<td>从睡眠低血压恢复</td>
+</tr>
+<tr>
+<td>免疫系统</td>
+<td>抗炎、调节免疫反应</td>
+<td>降低晨间过敏反应</td>
+</tr>
+<tr>
+<td>认知功能</td>
+<td>提高警觉性、注意力</td>
+<td>思维清晰，反应迅速</td>
+</tr>
+<tr>
+<td>情绪调节</td>
+<td>影响血清素、多巴胺</td>
+<td>积极情绪，动力增强</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_8">三、智能家居中的传感器原理</h3>
+<p>现代智能家居就像给房子装上了"感官系统"，各种传感器充当着眼睛、耳朵、鼻子的角色。</p>
+<h4 id="1">1. 光线传感器（环境光传感器）</h4>
+<p><strong>工作原理</strong>：利用光电效应，将光信号转换为电信号</p>
+<div class="codehilite"><pre><span></span><code><span class="n">光线传感器结构示意图</span><span class="err">：</span>
+
+<span class="w">     </span><span class="n">入射光</span>
+<span class="w">        </span><span class="err">↓</span>
+<span class="w">   </span><span class="o">[</span><span class="n">透镜聚光</span><span class="o">]</span>
+<span class="w">        </span><span class="err">↓</span>
+<span class="w">   </span><span class="err">╔═══════╗</span>
+<span class="w">   </span><span class="err">║</span><span class="n">光敏电阻</span><span class="err">║</span><span class="w"> </span><span class="err">←</span><span class="w"> </span><span class="n">阻值随光强变化</span>
+<span class="w">   </span><span class="err">╚═══════╝</span>
+<span class="w">        </span><span class="err">│</span>
+<span class="w">   </span><span class="o">[</span><span class="n">分压电路</span><span class="o">]</span>
+<span class="w">        </span><span class="err">│</span>
+<span class="w">   </span><span class="o">[</span><span class="n">ADC转换</span><span class="o">]</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">数字信号</span>
+<span class="w">        </span><span class="err">│</span>
+<span class="w">   </span><span class="o">[</span><span class="n">MCU处理</span><span class="o">]</span><span class="w"> </span><span class="err">→</span><span class="w"> </span><span class="n">控制决策</span>
+</code></pre></div>
+
+<p><strong>常见类型对比</strong>：</p>
+<p>| 传感器类型 | 原理 | 优点 | 缺点 | 应用场景 |</p>
+<table>
+<thead>
+<tr>
+<th>传感器类型</th>
+<th>原理</th>
+<th>优点</th>
+<th>缺点</th>
+<th>应用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>光敏电阻(LDR)</td>
+<td>光导效应</td>
+<td>便宜、简单</td>
+<td>响应慢、非线性</td>
+<td>路灯控制</td>
+</tr>
+<tr>
+<td>光电二极管</td>
+<td>光生伏特效应</td>
+<td>响应快、线性好</td>
+<td>需要放大电路</td>
+<td>手机屏幕亮度</td>
+</tr>
+<tr>
+<td>光电晶体管</td>
+<td>光电流放大</td>
+<td>灵敏度高</td>
+<td>温度影响大</td>
+<td>安防系统</td>
+</tr>
+<tr>
+<td>CMOS图像传感器</td>
+<td>光电转换阵列</td>
+<td>可识别图像</td>
+<td>成本高、功耗大</td>
+<td>智能摄像头</td>
+</tr>
+</tbody>
+</table>
+<h4 id="2">2. 温湿度传感器</h4>
+<p><strong>DHT22数字温湿度传感器工作原理</strong>：</p>
+<p>温度测量：</p>
+<ul>
+<li>使用NTC热敏电阻（负温度系数）</li>
+<li>温度↑ → 电阻↓ → 电压变化 → 温度读数</li>
+</ul>
+<p>湿度测量：</p>
+<ul>
+<li>电容式湿度传感器</li>
+<li>湿度↑ → 介电常数↑ → 电容↑ → 湿度读数</li>
+</ul>
+<div class="codehilite"><pre><span></span><code>传感器内部结构：
+
+    ┌─────────────────┐
+    │  湿度感应层      │ ← 聚合物薄膜
+    │ ═══════════════ │
+    │  电极板(上)      │
+    │ ─ ─ ─ ─ ─ ─ ─  │ ← 空气间隙(电容)
+    │  电极板(下)      │
+    │ ═══════════════ │
+    │  温度感应元件    │ ← NTC电阻
+    └─────────────────┘
+            │
+      [信号处理芯片]
+            │
+      [数字输出接口]
+</code></pre></div>
+
+<h4 id="3-pir">3. 人体红外传感器（PIR）</h4>
+<p><strong>原理</strong>：检测人体发出的8-14μm红外辐射</p>
+<div class="codehilite"><pre><span></span><code>PIR传感器检测原理：
+
+     人体移动方向 →
+
+    Zone A    |    Zone B
+    ─────────┼──────────
+
+       +      |      -      ← 检测区域
+    ─────────┼──────────
+              ↓
+         [菲涅尔透镜]     ← 聚焦红外线
+              ↓
+       [热释电传感器]     ← 产生电荷
+              ↓
+        [放大电路]
+              ↓
+        [比较电路]
+              ↓
+     触发信号(有人/无人)
+</code></pre></div>
+
+<p><strong>为什么能检测到人体？</strong></p>
+<ul>
+<li>人体温度约36-37°C，与环境温差明显</li>
+<li>人体辐射峰值波长约9.4μm（根据维恩位移定律）</li>
+<li>移动时造成红外辐射变化，产生电信号</li>
+</ul>
+<h4 id="4">4. 智能家居联动逻辑</h4>
+<div class="codehilite"><pre><span></span><code>智能唤醒系统工作流程：
+
+     [时钟触发 6:00]
+            ↓
+    ┌───────────────┐
+    │   中央控制器   │
+    └───────────────┘
+            ↓
+    ┌───────┴───────┬───────┬───────┐
+    ↓               ↓       ↓       ↓
+[唤醒灯]      [温控器]  [窗帘]  [音响]
+0→3000K       22→24°C   关→开   静音→轻柔
+(15min)       (10min)   (5min)  (渐强)
+    ↓               ↓       ↓       ↓
+    └───────┬───────┴───────┴───────┘
+            ↓
+    [传感器反馈循环]
+
+    - 光线传感器检测
+    - 人体动作检测
+    - 声音识别(可选)
+            ↓
+    [自适应调整]
+    根据用户习惯优化
+</code></pre></div>
+
+<h2 id="_9">💡 生活应用</h2>
+<h3 id="_10">优化起床体验的科学方法</h3>
+<ol>
+<li>
+<p><strong>光照唤醒法</strong>
+   - 使用模拟日出的唤醒灯，提前30分钟开始渐亮
+   - 选择2700K-6500K可调色温的灯具
+   - 醒后立即拉开窗帘，接受自然光照射15分钟</p>
+</li>
+<li>
+<p><strong>皮质醇管理</strong>
+   - 固定起床时间，即使周末也保持一致（±30分钟）
+   - 醒后避免立即查看手机，防止信息刺激过度提升皮质醇
+   - 早晨适度运动5-10分钟，帮助皮质醇正常升高</p>
+</li>
+<li>
+<p><strong>褪黑素调节</strong>
+   - 晚上9点后调暗室内灯光，使用暖色光源
+   - 睡前1小时避免电子屏幕，或使用防蓝光模式
+   - 卧室保持完全黑暗，遮光窗帘+眼罩双重保障</p>
+</li>
+<li>
+<p><strong>智能家居设置建议</strong></p>
+</li>
+</ol>
+<p>| 时间 | 设备 | 参数设置 | 科学依据 |</p>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>设备</th>
+<th>参数设置</th>
+<th>科学依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起床前30分钟</td>
+<td>唤醒灯</td>
+<td>0→10%亮度</td>
+<td>缓慢抑制褪黑素</td>
+</tr>
+<tr>
+<td>起床前15分钟</td>
+<td>温控</td>
+<td>+2°C</td>
+<td>体温上升促进觉醒</td>
+</tr>
+<tr>
+<td>起床前5分钟</td>
+<td>音响</td>
+<td>自然音&lt;40dB</td>
+<td>听觉皮层逐渐激活</td>
+</tr>
+<tr>
+<td>起床时</td>
+<td>窗帘</td>
+<td>自动打开</td>
+<td>自然光促进皮质醇分泌</td>
+</tr>
+<tr>
+<td>起床后15分钟</td>
+<td>空净</td>
+<td>提高风速</td>
+<td>增加空气流通提神</td>
+</tr>
+</tbody>
+</table>
+<ol start="5">
+<li><strong>睡眠质量提升技巧</strong>
+   - 记录个人最佳睡眠时长（通常7-9小时）
+   - 使用90分钟睡眠周期计算起床时间
+   - 维持卧室温度18-22°C，湿度40-60%</li>
+</ol>
+<h3 id="_11">常见误区解答</h3>
+<p>❌ <strong>误区1</strong>："闹钟响了再睡5分钟"
+✅ <strong>真相</strong>：会打断睡眠周期，造成睡眠惰性更严重</p>
+<p>❌ <strong>误区2</strong>："周末补觉可以还睡眠债"
+✅ <strong>真相</strong>：会打乱生物钟，造成"社交时差"</p>
+<p>❌ <strong>误区3</strong>："褪黑素保健品随便吃"
+✅ <strong>真相</strong>：长期服用可能抑制自身分泌，建议遵医嘱</p>
+<h2 id="_12">📊 知识延伸</h2>
+<h3 id="_13">不同年龄的生物钟差异</h3>
+<div class="codehilite"><pre><span></span><code>生物钟类型分布图：
+
+清晨型(百灵鸟型)          夜晚型(猫头鹰型)
+     5%                      20%
+   ←─┼─────────────────────────┼→
+     │                         │
+  4:00起                   12:00起
+  20:00困                   2:00困
+
+         中间型 75%
+    ←─────────┼─────────→
+          6:30起
+          22:30困
+
+年龄与生物钟关系：
+儿童期：偏清晨型 → 青春期：明显夜晚型
+→ 成年期：逐渐回归 → 老年期：显著清晨型
+</code></pre></div>
+
+<h3 id="_14">全球不同地区的日出时间对生物钟的影响</h3>
+<p>| 城市 | 夏至日出 | 冬至日出 | 日照时长差 | 褪黑素分泌特点 |</p>
+<table>
+<thead>
+<tr>
+<th>城市</th>
+<th>夏至日出</th>
+<th>冬至日出</th>
+<th>日照时长差</th>
+<th>褪黑素分泌特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>哈尔滨</td>
+<td>3:41</td>
+<td>7:04</td>
+<td>7小时23分</td>
+<td>季节性波动极大</td>
+</tr>
+<tr>
+<td>北京</td>
+<td>4:45</td>
+<td>7:33</td>
+<td>5小时36分</td>
+<td>季节性波动大</td>
+</tr>
+<tr>
+<td>上海</td>
+<td>4:50</td>
+<td>6:49</td>
+<td>4小时38分</td>
+<td>季节性波动中等</td>
+</tr>
+<tr>
+<td>广州</td>
+<td>5:42</td>
+<td>7:03</td>
+<td>3小时4分</td>
+<td>全年相对稳定</td>
+</tr>
+<tr>
+<td>新加坡</td>
+<td>6:57</td>
+<td>7:04</td>
+<td>25分钟</td>
+<td>全年几乎恒定</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_15">未来科技展望</h3>
+<ol>
+<li>
+<p><strong>个性化生物钟调节</strong>
+   - 基因检测确定个人时钟基因型
+   - AI算法定制最佳作息方案
+   - 智能光疗眼镜精准调节</p>
+</li>
+<li>
+<p><strong>非侵入式激素监测</strong>
+   - 智能手表实时监测皮质醇
+   - 呼吸检测褪黑素水平
+   - 泪液分析激素变化</p>
+</li>
+<li>
+<p><strong>环境自适应系统</strong>
+   - 根据季节自动调整唤醒策略
+   - 检测睡眠阶段精准唤醒
+   - 多感官协同优化起床体验</p>
+</li>
+</ol>
+<hr />
+<p><em>下一章预告：<a href="chapter2.html">Chapter 2: 早餐时光</a> - 跟随王芳探索厨房里的化学反应</em></p>
+            </article>
+            
+            <nav class="page-nav"><a href="index.html" class="nav-link prev">← 日常生活中的科学密码</a><a href="chapter2.html" class="nav-link next">Chapter 2: 早餐时光 (7:00-8:00) →</a></nav>
+        </main>
+    </div>
+</body>
+</html>
